@@ -30,10 +30,11 @@ Prerequisites (Mac instructions)
 *  Robot (for the TO Release, not sure this is needed for PO, although the tool jar is downloaded each time you run the Makefile)
     - https://github.com/ontodev/robot 
 * Download those 2 files (for Mac only)
-•	https://build.berkeleybop.org/job/robot/lastSuccessfulBuild/artifact/bin/robot.jar
-•	https://build.berkeleybop.org/job/robot/lastSuccessfulBuild/artifact/bin/robot
-•	Copy the files in the following directory: /usr/local/bin/
-•	Command: cp file1 /usr/local/bin/file1 
+    - https://build.berkeleybop.org/job/robot/lastSuccessfulBuild/artifact/bin/robot.jar
+    - https://build.berkeleybop.org/job/robot/lastSuccessfulBuild/artifact/bin/robot
+
+* Copy the files in the following directory: /usr/local/bin/
+    - Command: cp file1 /usr/local/bin/file1 
 
 * Maven: follow the instructions on the maven website or use Homebrew
     - Command (homebrew): brew install maven
