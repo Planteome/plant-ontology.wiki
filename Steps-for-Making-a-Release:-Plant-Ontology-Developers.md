@@ -1,0 +1,45 @@
+### 
+* Run the make file using the command : make –f Makefile
+** You need internet access for that
+** Push the result to GitHub : po.obo and po.owl are updated
+** Create a new release on Github (tab Release)
+
+-	Prerequisite (Mac instructions)
+o	Owltools
+•	Install owltools: https://github.com/owlcollab/owltools/wiki/Install-OWLTools
+•	Easy way: download those 2 files (I did not test it but should work)
+•	http://build.berkeleybop.org/userContent/owltools/owltools
+•	http://build.berkeleybop.org/userContent/owltools/owltools-runner-all.jar 
+•	copy the files in the following directory: /usr/local/bin
+o	command: cp file1 /usr/local/bin/file1 
+o	replace file 1 by the name of the file you want to copy
+•	Hard way: building from sources
+•	Clone the Github repo:
+o	Command: git clone https://github.com/owlcollab/owltools.git 
+•	Go to the OWLTools-Parent directory:
+o	Command: cd owltools/OWLTools-Parent
+•	Build from sources (take time)
+o	Command: mvn clean install
+•	Copy the file in the following directory: /usr/local/bin
+o	command: cp owltools/OWLTools-Runner/bin/owltools /usr/local/bin/owltools
+•	Oort is also needed during the release process (but that might change soon)
+•	Copy the file in the following directory: /usr/local/bin
+o	command: cp owltools/ OWLTools-Oort/bin/ ontology-release-runner /usr/local/bin/ontology-release-runner
+o	Robot (for the TO Release, not sure this is needed for PO, although the tool jar is downloaded each time you run the Makefile)
+•	https://github.com/ontodev/robot 
+•	Download those 2 files (for Mac only)
+•	https://build.berkeleybop.org/job/robot/lastSuccessfulBuild/artifact/bin/robot.jar
+•	https://build.berkeleybop.org/job/robot/lastSuccessfulBuild/artifact/bin/robot
+•	Copy the files in the following directory: /usr/local/bin/
+•	Command: cp file1 /usr/local/bin/file1 
+o	Maven: follow the instructions on the maven website or use Homebrew
+•	Command (homebrew): brew install maven
+o	wget: use homebrew
+•	command: brew install wget
+o	Homebrew
+•	Follow the instructions on this webpage 
+•	Works for El Capitan (which as believe is your Mac OS version)
+•	https://coolestguidesontheplanet.com/installing-homebrew-on-os-x-el-capitan-10-11-package-manager-for-unix-apps/
+•	requires xcode
+
+
