@@ -1,10 +1,11 @@
 ### Prerequisites (Mac instructions)
 * Owltools
     * Install owltools: [https://github.com/owlcollab/owltools/wiki/Install-OWLTools](https://github.com/owlcollab/owltools/wiki/Install-OWLTools)
-* Easy way: download those 2 files (I did not test it but should work)
+* Easy way: download those 2 files (_mal:I did not test it but should work_)
     - http://build.berkeleybop.org/userContent/owltools/owltools
     - http://build.berkeleybop.org/userContent/owltools/owltools-runner-all.jar 
-    * Copy the files in the following directory: /usr/local/bin
+
+* Copy the files in the following directory: /usr/local/bin
     - command: cp file1 /usr/local/bin/file1 
     - replace file 1 by the name of the file you want to copy
 
