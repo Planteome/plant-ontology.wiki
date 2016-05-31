@@ -13,7 +13,6 @@ Prerequisites (Mac instructions)
     - command: cp file1 /usr/local/bin/file1 
     - replace file 1 by the name of the file you want to copy
 
-
 * Hard way: building from sources
     - Clone the Github repo:
       - Command: git clone https://github.com/owlcollab/owltools.git 
@@ -21,26 +20,30 @@ Prerequisites (Mac instructions)
       - Command: cd owltools/OWLTools-Parent
 * Build from sources (takes time)
     - Command: mvn clean install
-•	Copy the file in the following directory: /usr/local/bin
-o	command: cp owltools/OWLTools-Runner/bin/owltools /usr/local/bin/owltools
-•	Oort is also needed during the release process (but that might change soon)
-•	Copy the file in the following directory: /usr/local/bin
-o	command: cp owltools/ OWLTools-Oort/bin/ ontology-release-runner /usr/local/bin/ontology-release-runner
-o	Robot (for the TO Release, not sure this is needed for PO, although the tool jar is downloaded each time you run the Makefile)
-•	https://github.com/ontodev/robot 
-•	Download those 2 files (for Mac only)
+    - Copy the file in the following directory: /usr/local/bin
+    - command: cp owltools/OWLTools-Runner/bin/owltools /usr/local/bin/owltools
+    - Oort is also needed during the release process (but that might change soon)
+
+* Copy the file in the following directory: /usr/local/bin
+    - command: cp owltools/ OWLTools-Oort/bin/ ontology-release-runner /usr/local/bin/ontology-release-runner
+
+*  Robot (for the TO Release, not sure this is needed for PO, although the tool jar is downloaded each time you run the Makefile)
+    - https://github.com/ontodev/robot 
+* Download those 2 files (for Mac only)
 •	https://build.berkeleybop.org/job/robot/lastSuccessfulBuild/artifact/bin/robot.jar
 •	https://build.berkeleybop.org/job/robot/lastSuccessfulBuild/artifact/bin/robot
 •	Copy the files in the following directory: /usr/local/bin/
 •	Command: cp file1 /usr/local/bin/file1 
-o	Maven: follow the instructions on the maven website or use Homebrew
-•	Command (homebrew): brew install maven
-o	wget: use homebrew
-•	command: brew install wget
-o	Homebrew
-•	Follow the instructions on this webpage 
-•	Works for El Capitan (which as believe is your Mac OS version)
-•	https://coolestguidesontheplanet.com/installing-homebrew-on-os-x-el-capitan-10-11-package-manager-for-unix-apps/
-•	requires xcode
+
+* Maven: follow the instructions on the maven website or use Homebrew
+    - Command (homebrew): brew install maven
+    - wget: use homebrew
+    - command: brew install wget
+
+* Homebrew
+* Follow the instructions on this webpage 
+* Works for El Capitan (which as believe is your Mac OS version)
+    - https://coolestguidesontheplanet.com/installing-homebrew-on-os-x-el-capitan-10-11-package-manager-for-unix-apps/
+    - requires xcode
 
 
