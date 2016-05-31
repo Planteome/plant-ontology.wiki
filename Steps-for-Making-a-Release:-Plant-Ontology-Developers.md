@@ -1,10 +1,6 @@
 ### 
-* Run the make file using the command : make –f Makefile
-
-Note:  You need internet access for that
-
+* Run the make file using the command : make –f Makefile  (_Note:  You need internet access for that_)
 * Push the result to GitHub : po.obo and po.owl are updated
-
 * Create a new release on Github (tab Release)
 
 * Prerequisites (Mac instructions)
