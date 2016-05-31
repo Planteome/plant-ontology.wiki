@@ -1,9 +1,4 @@
-### 
-* Run the make file using the command : make –f Makefile  (_Note:  You need internet access for that_)
-* Push the result to GitHub : po.obo and po.owl are updated
-* Create a new release on Github (tab Release)
-
-Prerequisites (Mac instructions)
+### Prerequisites (Mac instructions)
 * Owltools
     * Install owltools: [https://github.com/owlcollab/owltools/wiki/Install-OWLTools](https://github.com/owlcollab/owltools/wiki/Install-OWLTools)
 * Easy way: download those 2 files (I did not test it but should work)
@@ -47,4 +42,10 @@ Prerequisites (Mac instructions)
     - https://coolestguidesontheplanet.com/installing-homebrew-on-os-x-el-capitan-10-11-package-manager-for-unix-apps/
     - requires xcode
 
+* Run the make file using the command: 
+    - make –f Makefile
+    - note:  You need internet access for that
+
+* Push the result to GitHub : po.obo and po.owl are updated
+* Create a new release on Github (tab Release)
 
