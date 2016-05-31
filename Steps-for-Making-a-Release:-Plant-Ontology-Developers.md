@@ -3,16 +3,17 @@
 * Push the result to GitHub : po.obo and po.owl are updated
 * Create a new release on Github (tab Release)
 
-* Prerequisites (Mac instructions)
-o	Owltools
-•	Install owltools: https://github.com/owlcollab/owltools/wiki/Install-OWLTools
-•	Easy way: download those 2 files (I did not test it but should work)
-•	http://build.berkeleybop.org/userContent/owltools/owltools
-•	http://build.berkeleybop.org/userContent/owltools/owltools-runner-all.jar 
-•	copy the files in the following directory: /usr/local/bin
+Prerequisites (Mac instructions)
+* Owltools
+* Install owltools: [https://github.com/owlcollab/owltools/wiki/Install-OWLTools](https://github.com/owlcollab/owltools/wiki/Install-OWLTools)
+* Easy way: download those 2 files (I did not test it but should work)
+- http://build.berkeleybop.org/userContent/owltools/owltools
+- http://build.berkeleybop.org/userContent/owltools/owltools-runner-all.jar 
+3. Copy the files in the following directory: /usr/local/bin
 o	command: cp file1 /usr/local/bin/file1 
 o	replace file 1 by the name of the file you want to copy
-•	Hard way: building from sources
+•	
+Hard way: building from sources
 •	Clone the Github repo:
 o	Command: git clone https://github.com/owlcollab/owltools.git 
 •	Go to the OWLTools-Parent directory:
