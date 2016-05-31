@@ -1,10 +1,13 @@
 ### 
 * Run the make file using the command : make –f Makefile
-** You need internet access for that
-** Push the result to GitHub : po.obo and po.owl are updated
-** Create a new release on Github (tab Release)
 
--	Prerequisite (Mac instructions)
+Note:  You need internet access for that
+
+* Push the result to GitHub : po.obo and po.owl are updated
+
+* Create a new release on Github (tab Release)
+
+* Prerequisites (Mac instructions)
 o	Owltools
 •	Install owltools: https://github.com/owlcollab/owltools/wiki/Install-OWLTools
 •	Easy way: download those 2 files (I did not test it but should work)
