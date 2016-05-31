@@ -25,9 +25,9 @@
 
 *  Robot (for the TO Release, not sure this is needed for PO, although the tool jar is downloaded each time you run the Makefile)
     - https://github.com/ontodev/robot 
-* Download those 2 files (for Mac only)
-    - https://build.berkeleybop.org/job/robot/lastSuccessfulBuild/artifact/bin/robot.jar
-    - https://build.berkeleybop.org/job/robot/lastSuccessfulBuild/artifact/bin/robot
+   * Download those 2 files (for Mac only)
+     - https://build.berkeleybop.org/job/robot/lastSuccessfulBuild/artifact/bin/robot.jar
+     - https://build.berkeleybop.org/job/robot/lastSuccessfulBuild/artifact/bin/robot
 
 * Copy the files in the following directory: /usr/local/bin/
     - Command: cp file1 /usr/local/bin/file1 
@@ -38,8 +38,8 @@
     - command: brew install wget
 
 * Homebrew
-* Follow the instructions on this webpage 
-* Works for El Capitan (which as believe is your Mac OS version)
+    * Follow the instructions on this webpage: 
+    * Works for El Capitan (which as believe is your Mac OS version)
     - https://coolestguidesontheplanet.com/installing-homebrew-on-os-x-el-capitan-10-11-package-manager-for-unix-apps/
     - requires xcode
 
