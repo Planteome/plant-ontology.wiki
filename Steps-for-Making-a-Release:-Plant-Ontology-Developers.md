@@ -39,14 +39,14 @@
     - command: brew install wget
 
 ### Homebrew
-    * Follow the instructions on this webpage: 
-    * Works for El Capitan (which as believe is your Mac OS version)
-    - https://coolestguidesontheplanet.com/installing-homebrew-on-os-x-el-capitan-10-11-package-manager-for-unix-apps/
-    - requires xcode
+* Follow the instructions on this webpage: 
+* Works for El Capitan (which as believe is your Mac OS version)
+- https://coolestguidesontheplanet.com/installing-homebrew-on-os-x-el-capitan-10-11-package-manager-for-unix-apps/
+- requires xcode
 
 * Run the make file using the command: 
-    - make –f Makefile
-    - note:  You need internet access for that
+- make –f Makefile
+- note:  You need internet access for that
 
 ## Push the result to GitHub : po.obo and po.owl are updated (also other files)
 
