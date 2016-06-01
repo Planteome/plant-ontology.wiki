@@ -8,16 +8,15 @@
 
 -_Note from mal: I did not test it but should work_
 
-
 * Copy the files in the following directory: /usr/local/bin
 - command: cp file1 /usr/local/bin/file1 
 - replace file 1 by the name of the file you want to copy
 
 ### Hard way: building from sources
-- Clone the Github repo:
-- Command: git clone https://github.com/owlcollab/owltools.git 
-- Go to the OWLTools-Parent directory:
-- Command: cd owltools/OWLTools-Parent
+* Clone the Github repo:
+    * Command: git clone https://github.com/owlcollab/owltools.git 
+* Go to the OWLTools-Parent directory:
+    * Command: cd owltools/OWLTools-Parent
 
 * Build from sources (takes time)
 - Command: mvn clean install
