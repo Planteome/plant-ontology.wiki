@@ -12,15 +12,16 @@
 - command: cp file1 /usr/local/bin/file1 
 - replace file 1 by the name of the file you want to copy
 
-### Hard way: building from sources
+## Hard way: building from sources
 * Clone the Github repo:
     * Command: git clone https://github.com/owlcollab/owltools.git 
 * Go to the OWLTools-Parent directory:
     * Command: cd owltools/OWLTools-Parent
 
-* Build from sources (takes time)
-- Command: mvn clean install
-- Copy the file in the following directory: /usr/local/bin
+### Build from sources (takes time)
+    * Command: mvn clean install
+
+    * Copy the file in the following directory: /usr/local/bin
 - command: cp owltools/OWLTools-Runner/bin/owltools /usr/local/bin/owltools
 - Oort is also needed during the release process (but that might change soon)
 
