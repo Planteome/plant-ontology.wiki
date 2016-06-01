@@ -1,7 +1,8 @@
-### Prerequisites (Mac instructions)
-* Owltools
+# Prerequisites (Mac instructions)
+## Owltools
     * Install owltools: [https://github.com/owlcollab/owltools/wiki/Install-OWLTools](https://github.com/owlcollab/owltools/wiki/Install-OWLTools)
-* Easy way: download those 2 files (_mal:I did not test it but should work_)
+
+### Easy way: download those 2 files (_mal:I did not test it but should work_)
     - http://build.berkeleybop.org/userContent/owltools/owltools
     - http://build.berkeleybop.org/userContent/owltools/owltools-runner-all.jar 
 
@@ -9,7 +10,7 @@
     - command: cp file1 /usr/local/bin/file1 
     - replace file 1 by the name of the file you want to copy
 
-* Hard way: building from sources
+### Hard way: building from sources
     - Clone the Github repo:
       - Command: git clone https://github.com/owlcollab/owltools.git 
     - Go to the OWLTools-Parent directory:
@@ -47,6 +48,7 @@
     - make –f Makefile
     - note:  You need internet access for that
 
-* Push the result to GitHub : po.obo and po.owl are updated
-* Create a new release on Github (tab Release)
+# Push the result to GitHub : po.obo and po.owl are updated (also other files)
+
+# Create a new release on GitHub (tab Release): [https://github.com/Planteome/plant-ontology/releases](https://github.com/Planteome/plant-ontology/releases)
 
