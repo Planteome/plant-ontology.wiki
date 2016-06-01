@@ -1,6 +1,6 @@
 # Prerequisites (Mac instructions)
 ## Owltools
-    * Install owltools: [https://github.com/owlcollab/owltools/wiki/Install-OWLTools](https://github.com/owlcollab/owltools/wiki/Install-OWLTools)
+* Install owltools: [https://github.com/owlcollab/owltools/wiki/Install-OWLTools](https://github.com/owlcollab/owltools/wiki/Install-OWLTools)
 
 ### Easy way: download those 2 files (_mal:I did not test it but should work_)
     - http://build.berkeleybop.org/userContent/owltools/owltools
@@ -33,12 +33,12 @@
 * Copy the files in the following directory: /usr/local/bin/
     - Command: cp file1 /usr/local/bin/file1 
 
-* Maven: follow the instructions on the maven website or use Homebrew
+### Maven: follow the instructions on the maven website or use Homebrew
     - Command (homebrew): brew install maven
     - wget: use homebrew
     - command: brew install wget
 
-* Homebrew
+### Homebrew
     * Follow the instructions on this webpage: 
     * Works for El Capitan (which as believe is your Mac OS version)
     - https://coolestguidesontheplanet.com/installing-homebrew-on-os-x-el-capitan-10-11-package-manager-for-unix-apps/
@@ -48,7 +48,7 @@
     - make –f Makefile
     - note:  You need internet access for that
 
-# Push the result to GitHub : po.obo and po.owl are updated (also other files)
+## Push the result to GitHub : po.obo and po.owl are updated (also other files)
 
-# Create a new release on GitHub (tab Release): [https://github.com/Planteome/plant-ontology/releases](https://github.com/Planteome/plant-ontology/releases)
+## Create a new release on GitHub (tab Release): [https://github.com/Planteome/plant-ontology/releases](https://github.com/Planteome/plant-ontology/releases)
 
