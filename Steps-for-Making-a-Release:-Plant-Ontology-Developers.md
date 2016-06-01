@@ -6,7 +6,7 @@
 - [http://build.berkeleybop.org/userContent/owltools/owltools](http://build.berkeleybop.org/userContent/owltools/owltools)
 - [http://build.berkeleybop.org/userContent/owltools/owltools-runner-all.jar ](http://build.berkeleybop.org/userContent/owltools/owltools-runner-all.jar)
 
--_Note from mal:I did not test it but should work_
+-_Note from mal: I did not test it but should work_
 
 
 * Copy the files in the following directory: /usr/local/bin
