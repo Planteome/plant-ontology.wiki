@@ -1,4 +1,5 @@
-# Prerequisites (Mac instructions)
+Mac instructions
+
 ## Owltools
 * Install owltools: [https://github.com/owlcollab/owltools/wiki/Install-OWLTools](https://github.com/owlcollab/owltools/wiki/Install-OWLTools)
 
