@@ -14,4 +14,6 @@ In order to ensure database integrity, identifiers are never removed. Terms that
 * PO Consortium- 0025001-0030000 
 * NYBG- 0030001-0035000
 * Cornell/MAG -0035001-0040000 
-* PO Properties -0040001-0040100 
+* PO Properties -0040001-0040100
+
+## Recently added terms:
