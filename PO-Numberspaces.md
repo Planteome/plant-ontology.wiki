@@ -16,5 +16,6 @@ In order to ensure database integrity, identifiers are never removed. Terms that
 * PO Properties -0040001-0040100
 
 ## Recently added terms:
-* PO:0025624 endodermis cell: A ground tissue cell (PO:0025030) that is part of a portion of endodermis (PO:0000252).
+* endodermis cell (PO:0025624): A ground tissue cell (PO:0025030) that is part of a portion of endodermis (PO:0000252).
+* cortex-endodermis initial cell (PO:0025625): An initial cell (PO:0004011) that produces cortex (PO:0005708) and endodermis (PO:0000252).
 
