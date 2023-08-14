@@ -1,4 +1,5 @@
 **Changes since October 2020 Release:**
+
 Apr 1, 2021
 - Made BFO compliant to test with browser
 
