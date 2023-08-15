@@ -1,4 +1,4 @@
-**Updates to PO in Planteome V5 July 2023 Release:**
+# Updates to PO in Planteome V5 July 2023 Release:
 ## New terms added:
 * endodermis cell (PO:0025624): A ground tissue cell (PO:0025030) that is part of a portion of endodermis (PO:0000252).
 - Moved new term endodermis cell to be is_a ground tissue cell, part of the endodermis and develops from root cortex-endodermis initial cell.
