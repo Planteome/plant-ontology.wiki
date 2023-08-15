@@ -6,7 +6,7 @@
 * cortex-endodermis initial cell (PO:0025625): An initial cell (PO:0004011) that produces cortex (PO:0005708) and endodermis (PO:0000252).
 - Fixed a few root initial cells, removed part_of quiescent center
 
-## Other Edits to PO
+**Other Edits to PO**
 
 * Added narrow synonym 'peg' to gynaphore PO:0006330
 
