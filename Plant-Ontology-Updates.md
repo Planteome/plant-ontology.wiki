@@ -1,10 +1,8 @@
-**Changes since October 2020 Release:**
+**Changes since Planteome V4 Aug 2020 Release:**
 
-Apr 1, 2021
-- Made BFO compliant to test with browser
 
-Aug 18, 2021
-- Changed the obo namespace from 'plant anatomy' to 'anatomical entity' which is a BFO term
+* Made BFO compliant to test with browser
+* Changed the obo namespace from 'plant anatomy' to 'anatomical entity' which is a BFO term
 
 Sept. 24th, 2021
 - replaced Caro:0000000 'anatomical entity' with BFO:0000040 'material entity'
