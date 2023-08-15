@@ -1,25 +1,13 @@
-**Changes since Planteome V4 Aug 2020 Release:**
-
+**Updates to PO in Planteome V5 July 2023 Release:**
 
 * Made BFO compliant to test with browser
 * Changed the obo namespace from 'plant anatomy' to 'anatomical entity' which is a BFO term
-
-Sept. 24th, 2021
-- replaced Caro:0000000 'anatomical entity' with BFO:0000040 'material entity'
-
-Nov 22, 2021
-- Fixing issues from OBO Dashboard- and added missing property values
+* Replaced Caro:0000000 'anatomical entity' with BFO:0000040 'material entity'
+* Fixed issues from OBO Dashboard- and added missing property values
     - Added 'OBSOLETE' to label and def'n of deprecated terms
     - Fixed duplicate synonyms
-
-Apr 4, 2022
-- Fixed 5 dbxrefs to old SF tracker #433 phloem terms
-
-Apr 6, 2022
-- Fixing typos in xrefs to old SF trackers, updated to new GH trackers
-
-Apr 7, 2022
-- Fixing typo, updated to new GH trackers
+* Fixed dbxrefs to old SF trackers #433 phloem terms
+* Fixed typos in xrefs to old SF trackers, updated to new GH trackers
 
 Apr 26- Jul 11, 2022
 - fixed definition dbxrefs
