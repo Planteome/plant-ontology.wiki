@@ -16,7 +16,7 @@
  - plant epidermal cell PO:0004013
  - plant epidermal initial cell PO:0000349
  
-### Updated the definitions of plant epidermis child terms:
+**Updated the definitions of plant epidermis child terms:**
 * leaf lamina epidermis
 * leaf lamina abaxial epidermis
 * leaf lamina adaxial epidermis
