@@ -78,5 +78,3 @@
 * Converted Agricola xrefs to DOIs
 * Updated the the dbx ref from GO Cell to CL Cell on plant cell
 * Updated the terms + def'ns for the plant ovule integument PO:0020021
-
-# Updates to PO in Planteome V6 January 2026 Release:
