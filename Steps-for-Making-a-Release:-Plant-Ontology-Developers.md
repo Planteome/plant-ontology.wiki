@@ -1,8 +1,7 @@
-* Navigate to the plant-ontology repository on your local machine
+* Navigate to the plant-ontology repository on your local machine (you will need internet access)
 
 * Run the make file using the command: 
  - make all
- - note:  You need internet access for that
 
 * Push the result to GitHub : po.obo and po.owl are updated (also other files)
 
