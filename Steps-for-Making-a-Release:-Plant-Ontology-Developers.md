@@ -1,3 +1,5 @@
+* Navigate to the plant-ontology repository on your local machine
+
 * Run the make file using the command: 
  - make all
  - note:  You need internet access for that
