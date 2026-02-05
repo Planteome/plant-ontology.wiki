@@ -20,63 +20,63 @@
 * bulliform cell (PO:0004001): An enlarged more or less thin-walled leaf pavement cell, present, with other similar cells, in longitudinal rows in leaves of monocots.
 * bundle sheath cell (PO:0025541): A ground tissue cell (PO:0000076) that is part of a bundle sheath (PO:0006023).
 * bundle sheath chlorenchyma cell (PO:0025542): A chlorenchyma cell (PO:0000076) that is part of a bundle sheath (PO:0006023).
-* callus parenchyma cell (PO:0025285A parenchyma cell that is part of a plant callus.
-* cambial initial cell (PO:0000295An initial cell (PO:0004011) that is part of the vascular cambium (PO:0005598) or cork cambium (PO:0005599), and by periclinal divisions, produces cells to the outside or inside of the cambial axis.
-* caulonema cell (PO:0030002A chlorenchyma cell that is part of a caulonema and has cross walls of adjacent cells that are oblique to the protonema axis.
-* caulonema meristematic apical cell (PO:0030081A protonema meristematic apical cell that is part of a caulonema.
-* chlorenchyma cell (PO:0000076A parenchyma cell containing chloroplasts; a component of leaf mesophyll and other green parenchyma tissue.
-* chloronema cell (PO:0030001A chlorenchyma cell that is part of a chloronema and has cross walls of adjacent cells that are perpendicular to the protonema axis.
-* chloronema meristematic apical cell (PO:0030082A protonema meristematic apical cell that is part of a chloronema.
-* collenchyma cell (PO:0000075An elongated plant cell with unevenly thickened non-lignified primary walls that is alive at maturity.
-* columella root cap initial cellPO:0020133A root initial cell (PO:0000059) that produces columella cells in the root cap (PO:0020123). In direct contact with quiescent center (PO:0020149).
-* companion cell (PO:0000071A parenchyma cell (PO:0000074) that is adjacent to a sieve tube element (PO:0000289) and arises from the same phloem mother cell (PO:0000400) as the sieve tube element.
-* cortex-endodermis initial cellPO:0025625An initial cell (PO:0004011) that produces cortex (PO:0005708) and endodermis (PO:0000252).
-* cultured plant cell (PO:0000005A plant cell (PO:0009002) that is grown or maintained in vitro.
-* early wood tracheary element (PO:0025461A secondary xylem tracheary element (PO:0025445) that is part of a portion of early wood (PO:0004515).
-* embryo apical cell (PO:0025284A sporophyte meristematic apical cell that is part of a plant embryo and is the uppermost cell formed after the first division of a zygote.
-* embryo basal cell (PO:0002002A native plant cell (PO:0025606) that is the lower-most cell formed after the first division of the plant zygote (PO:0000423) and is part of a plant embryo (PO:0009009).
-* embryo hypophysis (PO:0020109A native plant cell (PO:0025606) that is the uppermost cell of a suspensor (PO:0020108) and from which part of the root (PO:0009005) and root cap (PO:0020123) in a plant embryo (PO:0009009) of angiosperms are derived.
-* embryo plant cell (PO:0025028A native plant cell (PO:0025606) that is part of a plant embryo (PO:0009009).
-* embryo sac cell (PO:0025026A native plant cell (PO:0025606) that is part of an embryo sac (PO:0025074).
-* embryo sac central cell (PO:0020090An embryo sac cell (PO:0025026) that is largest cell in a mature embryo sac (PO:0025074).
-* embryo sac egg cell (PO:0025123A plant egg cell (PO:0020094) that is part of an egg apparatus (PO:0020096).
-* endodermis cell (PO:0025624A ground tissue cell (PO:0025030) that is part of a portion of endodermis (PO:0000252).
-* endodermal passage cell (PO:0006208Cell in the endodermal layer of the root with cell wall that remains non-thickened.
-* epidermal cork cell (PO:0000041One of the two types of short cells in the epidermis of grasses and bamboos. It is usually paired with silica cell.
-* epidermal rhizoid initial cell (PO:0030068A plant epidermal initial cell (PO:0000349) that gives rise to an epidermal rhizoid (PO:0030071).
-* epithem cell (PO:0000066A parenchyma cell of the mesophyll of a hydathode found between the xylem endings and the epidermis.
-* exodermal passage cell (PO:0006207A short cell in the dimorphic type of exodermis with cell wall that remains non-thickened.
-* female archesporial cell (PO:0006015An archesporial cell (PO:0030056) that is part of a megasporangium (PO:0025201) and divides to give rise to a megasporocyte (PO:0000431).
-* fusiform initial cell (PO:0000079An elongated cambial initial cell (PO:0000295) with approximately wedge-shaped ends that is part of the vascular cambium (PO:0005598) and gives rise to axial cells.
-* fiber tracheid (PO:0000355A xylem fiber cell (PO:0000274) with bordered pits with pit cavities.
-* gametophore axillary hair basal cell (PO:0030064An axillary hair basal cell that is part of a gametophore axillary hair base.
-* gametophore axillary hair terminal cell (PO:0030062An axillary hair terminal cell that is the long terminal cell of a gametophore axillary hair.
-* gametophore axis meristematic apical cell (PO:0030023A shoot axis meristematic apical cell at the tip of a gametophore axis.
-* gametophore bud initial cell (PO:0030083A protonema sub-apical initial hat gives rise to a gametophore bud.
-* gametophore meristematic apical cell (PO:0030019A shoot meristematic apical cell that is part of a gametophore.
-* gametophyte meristematic apical cell (PO:0030014An apical cell that is part of a whole plant in the gametophytic phase.
-* gelatinous fiber cell (PO:0025422A xylem fiber cell (PO:0000274) in which the inner-most layer of the secondary cell wall (GO:0009531) contains abundant cellulose and is poor in lignin.
-* generative cell (PO:0020097A spermatogenous cell (PO:0025525) of the microgametophyte (PO:0025280) that divides to produce two pollen sperm cells (PO:0025121).
-* ground tissue cell (PO:0025030A native plant cell (PO:0025606) that is part of a portion of ground tissue (PO:0025059).
-* guard cell (PO:0000293A shoot epidermal cell (PO:0025165) that is one of a pair of cells flanking the stomatal pore (PO:0008032).
-* guard mother cell (PO:0000351A shoot epidermal cell (PO:0025165) that divides to produce the guard cells (PO:0000293).
-* hydroid (PO:0025032A native plant cell (PO:0025606) that is dead at maturity, lacks specialized wall thickenings or lignin, and has tapered ends that are thin and partially hydrolyzed.
-* idioblast (PO:0000283A native plant cell (PO:0025606) that markedly differs in form, size, or contents from other cells in the same tissue.
-* initial cell (PO:0004011A meristematic cell (PO:0004010) that by division gives rise to two cells, one of which remains meristematic, while the other is added to the plant body.
-* intermediary companion cell (PO:0025460A companion cell (PO:0000400) that has dense cytoplasm, a small vacuole, proplastids rather than chloroplasts, and abundant and highly branched plasmodesmata linking it to adjacent mesophyll cells.
-* lateral root cap epidermal initial cell (PO:0000061A root initial cell (PO:0000059) that produces lateral root cap cells and root epidermis (PO:0006036).
-* laticifer cell (PO:0025031A ground tissue cell (PO:0025030) that contains latex.
-* late wood tracheary element (PO:0025462A secondary xylem tracheary element (PO:0025445) that is part of a portion of late wood (PO:0004516).
-* leaf abaxial pavement cell (PO:0025213A leaf pavement cell that is part of a leaf abaxial epidermis.
-* leaf adaxial pavement cell (PO:0025214A leaf pavement cell that is part of a leaf adaxial epidermis.
-* leaf guard cell (PO:0025237A phyllome guard cell that is part of a leaf stomatal complex.
-* leaf meristematic apical cell (PO:0030011A shoot meristematic apical cell that is part of a leaf apex.
-* leaf papilla cell (PO:0025167A papilla cell that is part of a leaf epidermis.
-* leaf pavement cell (PO:0025212An epidermal pavement cell that is part of a leaf epidermis.
-* leaf procambial cell (PO:0000063A procambial cell (PO:0025258) that is part of a leaf procambium (PO:0025259).
-* leaf-derived cultured plant cell (PO:0000007A cultured plant cell that was derived from leaf tissue.
+* callus parenchyma cell (PO:0025285): A parenchyma cell that is part of a plant callus.
+* cambial initial cell (PO:0000295): An initial cell (PO:0004011) that is part of the vascular cambium (PO:0005598) or cork cambium (PO:0005599), and by periclinal divisions, produces cells to the outside or inside of the cambial axis.
+* caulonema cell (PO:0030002): A chlorenchyma cell that is part of a caulonema and has cross walls of adjacent cells that are oblique to the protonema axis.
+* caulonema meristematic apical cell (PO:0030081): A protonema meristematic apical cell that is part of a caulonema.
+* chlorenchyma cell (PO:0000076): A parenchyma cell containing chloroplasts; a component of leaf mesophyll and other green parenchyma tissue.
+* chloronema cell (PO:0030001): A chlorenchyma cell that is part of a chloronema and has cross walls of adjacent cells that are perpendicular to the protonema axis.
+* chloronema meristematic apical cell (PO:0030082): A protonema meristematic apical cell that is part of a chloronema.
+* collenchyma cell (PO:0000075): An elongated plant cell with unevenly thickened non-lignified primary walls that is alive at maturity.
+* columella root cap initial cellPO:0020133): A root initial cell (PO:0000059) that produces columella cells in the root cap (PO:0020123). In direct contact with quiescent center (PO:0020149).
+* companion cell (PO:0000071): A parenchyma cell (PO:0000074) that is adjacent to a sieve tube element (PO:0000289) and arises from the same phloem mother cell (PO:0000400) as the sieve tube element.
+* cortex-endodermis initial cellPO:0025625): An initial cell (PO:0004011) that produces cortex (PO:0005708) and endodermis (PO:0000252).
+* cultured plant cell (PO:0000005): A plant cell (PO:0009002) that is grown or maintained in vitro.
+* early wood tracheary element (PO:0025461): A secondary xylem tracheary element (PO:0025445) that is part of a portion of early wood (PO:0004515).
+* embryo apical cell (PO:0025284): A sporophyte meristematic apical cell that is part of a plant embryo and is the uppermost cell formed after the first division of a zygote.
+* embryo basal cell (PO:0002002): A native plant cell (PO:0025606) that is the lower-most cell formed after the first division of the plant zygote (PO:0000423) and is part of a plant embryo (PO:0009009).
+* embryo hypophysis (PO:0020109): A native plant cell (PO:0025606) that is the uppermost cell of a suspensor (PO:0020108) and from which part of the root (PO:0009005) and root cap (PO:0020123) in a plant embryo (PO:0009009) of angiosperms are derived.
+* embryo plant cell (PO:0025028): A native plant cell (PO:0025606) that is part of a plant embryo (PO:0009009).
+* embryo sac cell (PO:0025026): A native plant cell (PO:0025606) that is part of an embryo sac (PO:0025074).
+* embryo sac central cell (PO:0020090): An embryo sac cell (PO:0025026) that is largest cell in a mature embryo sac (PO:0025074).
+* embryo sac egg cell (PO:0025123): A plant egg cell (PO:0020094) that is part of an egg apparatus (PO:0020096).
+* endodermis cell (PO:0025624): A ground tissue cell (PO:0025030) that is part of a portion of endodermis (PO:0000252).
+* endodermal passage cell (PO:0006208): Cell in the endodermal layer of the root with cell wall that remains non-thickened.
+* epidermal cork cell (PO:0000041): One of the two types of short cells in the epidermis of grasses and bamboos. It is usually paired with silica cell.
+* epidermal rhizoid initial cell (PO:0030068): A plant epidermal initial cell (PO:0000349) that gives rise to an epidermal rhizoid (PO:0030071).
+* epithem cell (PO:0000066): A parenchyma cell of the mesophyll of a hydathode found between the xylem endings and the epidermis.
+* exodermal passage cell (PO:0006207): A short cell in the dimorphic type of exodermis with cell wall that remains non-thickened.
+* female archesporial cell (PO:0006015): An archesporial cell (PO:0030056) that is part of a megasporangium (PO:0025201) and divides to give rise to a megasporocyte (PO:0000431).
+* fusiform initial cell (PO:0000079): An elongated cambial initial cell (PO:0000295) with approximately wedge-shaped ends that is part of the vascular cambium (PO:0005598) and gives rise to axial cells.
+* fiber tracheid (PO:0000355): A xylem fiber cell (PO:0000274) with bordered pits with pit cavities.
+* gametophore axillary hair basal cell (PO:0030064): An axillary hair basal cell that is part of a gametophore axillary hair base.
+* gametophore axillary hair terminal cell (PO:0030062): An axillary hair terminal cell that is the long terminal cell of a gametophore axillary hair.
+* gametophore axis meristematic apical cell (PO:0030023): A shoot axis meristematic apical cell at the tip of a gametophore axis.
+* gametophore bud initial cell (PO:0030083): A protonema sub-apical initial hat gives rise to a gametophore bud.
+* gametophore meristematic apical cell (PO:0030019): A shoot meristematic apical cell that is part of a gametophore.
+* gametophyte meristematic apical cell (PO:0030014): An apical cell that is part of a whole plant in the gametophytic phase.
+* gelatinous fiber cell (PO:0025422): A xylem fiber cell (PO:0000274) in which the inner-most layer of the secondary cell wall (GO:0009531) contains abundant cellulose and is poor in lignin.
+* generative cell (PO:0020097): A spermatogenous cell (PO:0025525) of the microgametophyte (PO:0025280) that divides to produce two pollen sperm cells (PO:0025121).
+* ground tissue cell (PO:0025030): A native plant cell (PO:0025606) that is part of a portion of ground tissue (PO:0025059).
+* guard cell (PO:0000293): A shoot epidermal cell (PO:0025165) that is one of a pair of cells flanking the stomatal pore (PO:0008032).
+* guard mother cell (PO:0000351): A shoot epidermal cell (PO:0025165) that divides to produce the guard cells (PO:0000293).
+* hydroid (PO:0025032): A native plant cell (PO:0025606) that is dead at maturity, lacks specialized wall thickenings or lignin, and has tapered ends that are thin and partially hydrolyzed.
+* idioblast (PO:0000283): A native plant cell (PO:0025606) that markedly differs in form, size, or contents from other cells in the same tissue.
+* initial cell (PO:0004011): A meristematic cell (PO:0004010) that by division gives rise to two cells, one of which remains meristematic, while the other is added to the plant body.
+* intermediary companion cell (PO:0025460): A companion cell (PO:0000400) that has dense cytoplasm, a small vacuole, proplastids rather than chloroplasts, and abundant and highly branched plasmodesmata linking it to adjacent mesophyll cells.
+* lateral root cap epidermal initial cell (PO:0000061): A root initial cell (PO:0000059) that produces lateral root cap cells and root epidermis (PO:0006036).
+* laticifer cell (PO:0025031): A ground tissue cell (PO:0025030) that contains latex.
+* late wood tracheary element (PO:0025462): A secondary xylem tracheary element (PO:0025445) that is part of a portion of late wood (PO:0004516).
+* leaf abaxial pavement cell (PO:0025213): A leaf pavement cell that is part of a leaf abaxial epidermis.
+* leaf adaxial pavement cell (PO:0025214): A leaf pavement cell that is part of a leaf adaxial epidermis.
+* leaf guard cell (PO:0025237): A phyllome guard cell that is part of a leaf stomatal complex.
+* leaf meristematic apical cell (PO:0030011): A shoot meristematic apical cell that is part of a leaf apex.
+* leaf papilla cell (PO:0025167): A papilla cell that is part of a leaf epidermis.
+* leaf pavement cell (PO:0025212): An epidermal pavement cell that is part of a leaf epidermis.
+* leaf procambial cell (PO:0000063): A procambial cell (PO:0025258) that is part of a leaf procambium (PO:0025259).
+* leaf-derived cultured plant cell (PO:0000007): A cultured plant cell that was derived from leaf tissue.
 * leptoid (PO:0025033A native plant cell (PO:0025606) that resembles in structure the sieve elements (PO:0025406) of vascular plants.
-* libriform fiber cell (PO:0004520A xylem fiber cell (PO:0000274) with simple pits.
+* libriform fiber cell (PO:0004520): A xylem fiber cell (PO:0000274) with simple pits.
 * long cell (PO:0004717A more or less rectangular leaf pavement cell in which the proximodistal dimension is several times longer than the transverse dimension.
 * male archesporial cell (PO:0006014An archesporial cell (PO:0030056) that is part of a microsporangium (PO:0025202) and divides to gives rise to a microsporocyte (PO:0020047).
 * megasporangium tapetum cell (PO:0025564A tapetum cell (PO:0025543) that is part of a megasporangium tapetum (PO:0025315).
