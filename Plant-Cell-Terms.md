@@ -1,6 +1,9 @@
 # These terms may be useful when for annotating single cell data experiments.
-* PO:0030057 | alar cell | A native plant cell (PO:0025606) located at the base of a non-vascular leaf (PO:0025075) adjacent to where the leaf attaches to the stem (PO:0009047).
-* PO:0025412 | albuminous cell | A parenchyma cell (PO:0000074) that is morphologically and physiologically associated with a sieve cell (PO:0025415) but does is not derived from the same initial cell (PO:0004011) as the sieve cell.
+* alar cell (PO:0030057): A native plant cell (PO:0025606) located at the base of a non-vascular leaf (PO:0025075) adjacent to where the leaf attaches to the stem (PO:0009047).
+* albuminous cell (PO:0025412): A parenchyma cell (PO:0000074) that is morphologically and physiologically associated with a sieve cell (PO:0025415) but does is not derived from the same initial cell (PO:0004011) as the sieve cell.
+
+
+
 * PO:0020093 | antipodal cell | Cell, commonly three in number as in the eight-nucleate embryo sac, located at the other end of the embryo sac from the egg cell.
 * PO:0025545 | anther wall tapetum cell | A microsporangium tapetum cell (PO:0025544) that is part of the anther wall tapetum (PO:0009071).
 * PO:0030052 | antheridium jacket layer cell | A native plant cell (PO:0025606) that is part of an antheridium jacket layer (PO:0030053).
