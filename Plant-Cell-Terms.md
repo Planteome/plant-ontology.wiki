@@ -139,7 +139,7 @@
 * primary xylem tracheary element (PO:0025444): A tracheary element (PO:0000290) that is part of a primary xylem tissue (PO:0005849).
 * procambial cell (PO:0025258): A meristematic cell (PO:0004010) that is part of a portion of procambium (PO:0025275).
 * procumbent ray secondary xylem parenchyma cell (PO:0004529): A ray secondary xylem parenchyma cell (PO:0004527) that is oriented with its longest dimension radial to the plant axis (PO:0025004) in which it is found.
-* prothallial cell (PO:0025533A native plant cell (PO:0025606) which is vegetative and develops from the division of the microspore (PO:0020048) of vascular plants other than angiosperms.
+* prothallial cell (PO:0025533):A native plant cell (PO:0025606) which is vegetative and develops from the division of the microspore (PO:0020048) of vascular plants other than angiosperms.
 * protonema meristematic apical cell (PO:0030046): A gametophyte meristematic apical cell that is part of a protonema.
 * protonema side branch initial cell (PO:0030067): An protonema sub-apical initial that gives rise to a branch of a protonema.
 * protonemal side branch rhizoid initial cell (PO:0030077): A protonema side branch initial that gives rise to a protonemal rhizoid.
@@ -148,71 +148,71 @@
 ## R
 * ray initial cell (PO:0000082): A cambial initial cell (PO:0000295) that gives rise to ray cells of the secondary xylem (PO:0005848) and secondary phloem (PO:0005043).
 * ray secondary xylem parenchyma cell (PO:0004527): A parenchyma cell (PO:0000074) that develops from a ray initial (PO:0000082) and is part of a portion of ray secondary xylem parenchyma (PO:0004534).
-* resin cell (PO:0025604A plant epidermal cell (PO:0004013) that secretes plant resin (PO:0025603), and may line resin canals (PO:0005665) and/or be associated with resin blisters (or cysts).
-* rhizoid meristematic apical cellPO:0030080): A gametophyte meristematic apical cell that is part of a rhizoid.
-* root cortex-endodermis initial cellPO:0000060): A root initial cell (PO:0000059) that produces root cortex (PO:0000258) and root endodermis (PO:0005059). In direct contact with quiescent center (PO:0020149).
+* resin cell (PO:0025604):A plant epidermal cell (PO:0004013) that secretes plant resin (PO:0025603), and may line resin canals (PO:0005665) and/or be associated with resin blisters (or cysts).
+* rhizoid meristematic apical cell (PO:0030080): A gametophyte meristematic apical cell that is part of a rhizoid.
+* root cortex-endodermis initial cell (PO:0000060): A root initial cell (PO:0000059) that produces root cortex (PO:0000258) and root endodermis (PO:0005059). In direct contact with quiescent center (PO:0020149).
 * root-derived cultured plant cell (PO:0000008): A cultured plant cell that was derived from root tissue.
 * root epidermal cell (PO:0025164): A plant epidermal cell (PO:0004013) that is part of a root epidermis (PO:0006036).
 * root giant cell (PO:0005026): Multinucleate cell developed by a series of events involving kayokinesis but not cytokinesis of the initial feeding cell. The events are induced by root knot nematodes (e.g., Meloidogyne sp. ) entering the feeding cells (any cells) of the root vascular system.
 * root hair cell (PO:0000256): A root epidermal cell (PO:0025164) that develops from a trichoblast (PO:0000262) and has as part a root hair (GO:0035618).
-* root initial cell (PO:0000059An initial cell (PO:0004011) that is part of a root apical meristem (PO:0020147) and by division gives rise to two cells, one of which remains in the meristem, while the other is produces different root cells.
-* root meristematic apical cell (PO:0030008A sporophyte meristematic apical cell that is part of a root tip.
-* root syncytium cell (PO:0005027Multinucleate cell developed by a series of events involving fusion with the neighboring dividing cells. The events are induced by cyst nematodes (e.g. <i>Heterodera schachtii</i>) entering the feeding cells (any cells) of the root vascular system.
+* root initial cell (PO:0000059): An initial cell (PO:0004011) that is part of a root apical meristem (PO:0020147) and by division gives rise to two cells, one of which remains in the meristem, while the other is produces different root cells.
+* root meristematic apical cell (PO:0030008): A sporophyte meristematic apical cell that is part of a root tip.
+* root syncytium cell (PO:0005027): Multinucleate cell developed by a series of events involving fusion with the neighboring dividing cells. The events are induced by cyst nematodes (e.g. <i>Heterodera schachtii</i>) entering the feeding cells (any cells) of the root vascular system.
 ## S
-* sclerenchyma cell (PO:0000077A ground tissue cell (PO:0025030) with a lignified secondary cell wall.
-* sclerid cell (PO:0025418A sclerenchyma cell (PO:0000077) with many pits in the secondary cell wall.
-* secondary phloem sieve cell (PO:0025456A sieve cell (PO:0025415) that is part of a portion of secondary phloem (PO:0005043).
-* secondary phloem sieve element (PO:0025453A sieve element (PO:0025406) that is part of a portion of secondary phloem (PO:0005043).
-* secondary phloem sieve tube element (PO:0025457A sieve tube element (PO:0000289) that is part of a portion of secondary phloem (PO:0005043).
-* secondary xylem parenchyma cell (PO:0004525A parenchyma cell (PO:0000074) that is part of a portion of secondary xylem parenchyma (PO:0004532).
-* secondary xylem tracheary element (PO:0025445A tracheary element (PO:0000290) that is part of a portion of secondary xylem tissue (PO:0005848).
-* secondary xylem tracheid (PO:0025447A tracheid PO:0000301 that is part of a portion of secondary xylem tissue (PO:0005848).
-* secondary xylem vessel member (PO:0025449A xylem vessel member (PO:0002003) that is part of a portion of secondary xylem tissue (PO:0005848).
-* sepal epidermis giant cell (PO:0025499An shoot epidermal pavement cell (PO:0000332) that is part of sepal epidermis (PO:0006040) and is approximately one fifth the length of a sepal (PO:0009031).
-* septate fiber cell (PO:0004521A plant fiber cell (PO:0025407) with thin transverse walls (septa), which are formed when mitosis occurs within the cell after development of a secondary cell wall (GO:0009531).
-* septate fiber tracheid (PO:0025419A fiber tracheid (PO:0000355) that has as parts one or more thin internal partitions or septa.
-* septate libriform fiber cell (PO:0025420A libriform fiber cell (PO:0004520) that has as parts one or more thin internal partitions or septa.
-* septate phloem fiber cell (PO:0025421A phloem fiber cell (PO:0004519) that has as parts one or more thin internal partitions or septa.
-* seta meristematic apical cell (PO:0030016A shoot axis meristematic apical cell at the tip of a seta.
+* sclerenchyma cell (PO:0000077): A ground tissue cell (PO:0025030) with a lignified secondary cell wall.
+* sclerid cell (PO:0025418): A sclerenchyma cell (PO:0000077) with many pits in the secondary cell wall.
+* secondary phloem sieve cell (PO:0025456): A sieve cell (PO:0025415) that is part of a portion of secondary phloem (PO:0005043).
+* secondary phloem sieve element (PO:0025453): A sieve element (PO:0025406) that is part of a portion of secondary phloem (PO:0005043).
+* secondary phloem sieve tube element (PO:0025457): A sieve tube element (PO:0000289) that is part of a portion of secondary phloem (PO:0005043).
+* secondary xylem parenchyma cell (PO:0004525): A parenchyma cell (PO:0000074) that is part of a portion of secondary xylem parenchyma (PO:0004532).
+* secondary xylem tracheary element (PO:0025445): A tracheary element (PO:0000290) that is part of a portion of secondary xylem tissue (PO:0005848).
+* secondary xylem tracheid (PO:0025447): A tracheid PO:0000301 that is part of a portion of secondary xylem tissue (PO:0005848).
+* secondary xylem vessel member (PO:0025449): A xylem vessel member (PO:0002003) that is part of a portion of secondary xylem tissue (PO:0005848).
+* sepal epidermis giant cell (PO:0025499): An shoot epidermal pavement cell (PO:0000332) that is part of sepal epidermis (PO:0006040) and is approximately one fifth the length of a sepal (PO:0009031).
+* septate fiber cell (PO:0004521): A plant fiber cell (PO:0025407) with thin transverse walls (septa), which are formed when mitosis occurs within the cell after development of a secondary cell wall (GO:0009531).
+* septate fiber tracheid (PO:0025419): A fiber tracheid (PO:0000355) that has as parts one or more thin internal partitions or septa.
+* septate libriform fiber cell (PO:0025420): A libriform fiber cell (PO:0004520) that has as parts one or more thin internal partitions or septa.
+* septate phloem fiber cell (PO:0025421): A phloem fiber cell (PO:0004519) that has as parts one or more thin internal partitions or septa.
+* seta meristematic apical cell (PO:0030016): A shoot axis meristematic apical cell at the tip of a seta.
 * sheath cell (PO:0004531Cell on the margin of, and tending to form a sheath around, the procumbent cells of a multi-seriate ray as seen in tangential section.
-* shoot axis meristematic apical cell (PO:0030010A shoot meristematic apical cell that is part of a shoot apex.
-* shoot epidermal cell (PO:0025165A plant epidermal cell (PO:0004013) that is part of a shoot axis epidermis (PO:0000112).
-* shoot epidermal pavement cell (PO:0000332A shoot epidermal cell (PO:0025165) that is relatively unspecialized at maturity.
-* shoot meristematic apical cell (PO:0030009A meristematic apical cell that is part of a shoot system.
-* short cell (PO:0004718An isodiametric leaf pavement cell.
-* sieve cell (PO:0025415A sieve element (PO:0025406) in which the sieve areas are not aggregated into sieve plates (GO:0097218).
-* sieve element (PO:0025406A native plant cell (PO:0025606) that is part of a portion of phloem tissue (PO:0005417), has sieve areas in its walls, and lacks a nucleus in its mature protoplast.
-* sieve tube element (PO:0000289A sieve element (PO:0025406) that is part of a sieve tube (PO:0025416) and has as parts sieve areas aggregated into sieve plates (GO:0097218).
-* silica cell (PO:0004009Cells with deposits of silica in them. One of the two types of short cells in the epidermis of grasses and bamboos. It is usually paired with epidermal cork cell.
+* shoot axis meristematic apical cell (PO:0030010): A shoot meristematic apical cell that is part of a shoot apex.
+* shoot epidermal cell (PO:0025165): A plant epidermal cell (PO:0004013) that is part of a shoot axis epidermis (PO:0000112).
+* shoot epidermal pavement cell (PO:0000332): A shoot epidermal cell (PO:0025165) that is relatively unspecialized at maturity.
+* shoot meristematic apical cell (PO:0030009): A meristematic apical cell that is part of a shoot system.
+* short cell (PO:0004718): An isodiametric leaf pavement cell.
+* sieve cell (PO:0025415): A sieve element (PO:0025406) in which the sieve areas are not aggregated into sieve plates (GO:0097218).
+* sieve element (PO:0025406): A native plant cell (PO:0025606) that is part of a portion of phloem tissue (PO:0005417), has sieve areas in its walls, and lacks a nucleus in its mature protoplast.
+* sieve tube element (PO:0000289): A sieve element (PO:0025406) that is part of a sieve tube (PO:0025416) and has as parts sieve areas aggregated into sieve plates (GO:0097218).
+* silica cell (PO:0004009): Cells with deposits of silica in them. One of the two types of short cells in the epidermis of grasses and bamboos. It is usually paired with epidermal cork cell.
 * socket cell (PO:0000115A shoot epidermal cell (PO:0025165) that surrounds a trichome (PO:0000282) and provides its support.
-* spermatogenous cell (PO:0025525A native plant cell (PO:0025606) that gives rise to one or more plant sperm cells (PO:0000084).
-* spongy mesophyll cell (PO:0006205Irregularly-shaped, chlorenchymatous cell, separated by large air spaces.
-* sporocyte (PO:0006204A native plant cell (PO:0025606) which is diploid (2n), and undergoes meiosis (GO:0007126) to produce four haploid (1n) plant spores (PO:0025017).
-* sporophyte meristematic apical cell (PO:0030015A meristematic apical cell that is part of a whole plant in the sporophytic phase.
-* stereid (PO:0030045A ground tissue cell with thickened cell walls.
-* stigma papilla cell (PO:0025168A papilla cell that is part of a stigma epidermis.
-* stomatal initial cell (PO:0000062An plant epidermal initial cell (PO:0000349) that undergoes several rounds of uneven division, each time giving rise to a larger daughter cell that differentiates into an epidermal ground cell and a smaller daughter cell that remains meristematic, until the meristematic cell (PO:0004010) differentiates into a guard mother cell (PO:0000351).
-* subsidiary cell (PO:0000284A shoot epidermal cell (PO:0025165) associated with a stomatal pore (PO:0008032) and at least morphologically distinguishable from the other epidermal cells.
-* synergid (PO:0000191Cell, usually two in number, in the micropylar end of the embryo sac of angiosperms associated with the egg in the egg apparatus.
+* spermatogenous cell (PO:0025525): A native plant cell (PO:0025606) that gives rise to one or more plant sperm cells (PO:0000084).
+* spongy mesophyll cell (PO:0006205): Irregularly-shaped, chlorenchymatous cell, separated by large air spaces.
+* sporocyte (PO:0006204): A native plant cell (PO:0025606) which is diploid (2n), and undergoes meiosis (GO:0007126) to produce four haploid (1n) plant spores (PO:0025017).
+* sporophyte meristematic apical cell (PO:0030015): A meristematic apical cell that is part of a whole plant in the sporophytic phase.
+* stereid (PO:0030045): A ground tissue cell with thickened cell walls.
+* stigma papilla cell (PO:0025168): A papilla cell that is part of a stigma epidermis.
+* stomatal initial cell (PO:0000062): An plant epidermal initial cell (PO:0000349) that undergoes several rounds of uneven division, each time giving rise to a larger daughter cell that differentiates into an epidermal ground cell and a smaller daughter cell that remains meristematic, until the meristematic cell (PO:0004010) differentiates into a guard mother cell (PO:0000351).
+* subsidiary cell (PO:0000284): A shoot epidermal cell (PO:0025165) associated with a stomatal pore (PO:0008032) and at least morphologically distinguishable from the other epidermal cells.
+* synergid (PO:0000191): Cell, usually two in number, in the micropylar end of the embryo sac of angiosperms associated with the egg in the egg apparatus.
 ## T
-* tapetum cell (PO:0025543A native plant cell (PO:0025606) that is part of the tapetum (PO:0025313).
+* tapetum cell (PO:0025543): A native plant cell (PO:0025606) that is part of the tapetum (PO:0025313).
 * thallus meristematic apical cell (PO:0030025A gametophyte apical cell that is part of a thallus.
-* tile cell (PO:0004530Empty upright ray cell of approximately the same height as the procumbent ray cell and occurring in indeterminate horizontal series usually interspersed among the procumbent cells.
-* tmema cell (PO:0030059A native plant cell (PO:0025606) at the base of a gemma (PO:0025614) or adjacent to a brachycyte (PO:0030058) that breaks down to allow abscission of the gemma or brachycyte.
-* tracheary element (PO:0000290A native plant cell (PO:0025606) that has a lignified cell wall with secondary thickening and bordered pits.
-* transfer cell (PO:0000078A cell with wall ingrowths (or invaginations) that increase the surface of the plasmalemma.
+* tile cell (PO:0004530): Empty upright ray cell of approximately the same height as the procumbent ray cell and occurring in indeterminate horizontal series usually interspersed among the procumbent cells.
+* tmema cell (PO:0030059): A native plant cell (PO:0025606) at the base of a gemma (PO:0025614) or adjacent to a brachycyte (PO:0030058) that breaks down to allow abscission of the gemma or brachycyte.
+* tracheary element (PO:0000290): A native plant cell (PO:0025606) that has a lignified cell wall with secondary thickening and bordered pits.
+* transfer cell (PO:0000078): A cell with wall ingrowths (or invaginations) that increase the surface of the plasmalemma.
 * transfer companion cell (PO:0025458A companion cell (PO:0000400) that is a transfer cell (PO:0000078) with many cell wall invaginations.
-* trichoblast (PO:0000262A root epidermal cell (PO:0025164) that is the smaller cell produced by the asymmetric division of an epidermal intial cell (PO:0000349) and gives rise to a root hair (GO:0035618).
-* trichome cell (PO:0008030A plant cell (PO:0009002) that is part of a multicellular trichome (PO:0000282).
-* unicellular plant gametangium (PO:0025521A native plant cell (PO:0025606) that produces one or more gametes (PO:0025006) and participates in the gametophyte development stage (PO:0028003).
+* trichoblast (PO:0000262): A root epidermal cell (PO:0025164) that is the smaller cell produced by the asymmetric division of an epidermal intial cell (PO:0000349) and gives rise to a root hair (GO:0035618).
+* trichome cell (PO:0008030): A plant cell (PO:0009002) that is part of a multicellular trichome (PO:0000282).
+* unicellular plant gametangium (PO:0025521): A native plant cell (PO:0025606) that produces one or more gametes (PO:0025006) and participates in the gametophyte development stage (PO:0028003).
 ## U, V
-* unicellular trichome (PO:0025537A trichome (PO:0000282) that is a single plant cell (PO:0009002).
+* unicellular trichome (PO:0025537): A trichome (PO:0000282) that is a single plant cell (PO:0009002).
 * upright ray secondary xylem parenchyma cell (PO:0004528A ray secondary xylem parenchyma cell (PO:0004527) that is oriented with its longest dimension parallel to the plant axis (PO:0025004) in which it is found.
-* vascular leaf founder cell (PO:0025592A phyllome founder cell (PO:0025586) that is part of a vascular leaf anlagen (PO:0025431).
-* vascular leaf meristematic apical cell (PO:0030012A leaf meristematic apical cell that is part of the leaf apex of a vascular leaf.
-* vascular shoot axis meristematic apical cell (PO:0030024A shoot axis meristematic apical cell at the tip of a shoot apex in a shoot system that has as part vascular tissue.
-* ventral canal cell (PO:0025524A native plant cell (PO:0025606) that develops from the archegonium central cell (PO:0025509), and lies at the base of the archegonium neck (PO:0030039), above the archegonium egg cell (PO:0025122) in the venter (PO:0030038).
+* vascular leaf founder cell (PO:0025592): A phyllome founder cell (PO:0025586) that is part of a vascular leaf anlagen (PO:0025431).
+* vascular leaf meristematic apical cell (PO:0030012): A leaf meristematic apical cell that is part of the leaf apex of a vascular leaf.
+* vascular shoot axis meristematic apical cell (PO:0030024): A shoot axis meristematic apical cell at the tip of a shoot apex in a shoot system that has as part vascular tissue.
+* ventral canal cell (PO:0025524): A native plant cell (PO:0025606) that develops from the archegonium central cell (PO:0025509), and lies at the base of the archegonium neck (PO:0030039), above the archegonium egg cell (PO:0025122) in the venter (PO:0030038).
 ## X
-* xylem fiber cell (PO:0000274A fiber cell (PO:0025407) that is part of a portion of xylem (PO:0005352) tissue.
-* xylem pole pericycle cell (PO:0000064A pericycle cell that is adjacent to the protoxylem of a vascular bundle.
+* xylem fiber cell (PO:0000274): A fiber cell (PO:0025407) that is part of a portion of xylem (PO:0005352) tissue.
+* xylem pole pericycle cell (PO:0000064): A pericycle cell that is adjacent to the protoxylem of a vascular bundle.
 
