@@ -1,4 +1,4 @@
-# These terms may be useful when for annotating single cell data experiments.
+# Plant cell terms for annotating single cell data experiments.
 ## A
 * alar cell (PO:0030057): A native plant cell (PO:0025606) located at the base of a non-vascular leaf (PO:0025075) adjacent to where the leaf attaches to the stem (PO:0009047).
 * albuminous cell (PO:0025412): A parenchyma cell (PO:0000074) that is morphologically and physiologically associated with a sieve cell (PO:0025415) but does is not derived from the same initial cell (PO:0004011) as the sieve cell.
