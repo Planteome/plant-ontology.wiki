@@ -1,4 +1,5 @@
 # These terms may be useful when for annotating single cell data experiments.
+## A
 * alar cell (PO:0030057): A native plant cell (PO:0025606) located at the base of a non-vascular leaf (PO:0025075) adjacent to where the leaf attaches to the stem (PO:0009047).
 * albuminous cell (PO:0025412): A parenchyma cell (PO:0000074) that is morphologically and physiologically associated with a sieve cell (PO:0025415) but does is not derived from the same initial cell (PO:0004011) as the sieve cell.
 * antipodal cell (PO:0020093): Cell, commonly three in number as in the eight-nucleate embryo sac, located at the other end of the embryo sac from the egg cell.
@@ -14,12 +15,14 @@
 * axial secondary xylem parenchyma cell (PO:0004526): A secondary xylem parenchyma cell (PO:0004525) that is part of a portion of axial secondary xylem parenchyma (PO:0004533).
 * axillary hair basal cell (PO:0025319): A trichome cell (PO:0008030) that is part of a base of an axillary hair (PO:0025316).
 * axillary hair terminal cell (PO:0025317): A trichome cell (PO:0008030) that is the long terminal cell of an axillary hair (PO:0008030).
+## B
 * basal endosperm transfer cell (PO:0009018): A transfer cell that is part of a basal endosperm transfer layer.
 * body cell (PO:0025526): A spermatogenous cell (PO:0025525) of the microgametophyte (PO:0025280) that divides to produce a vegetative cell (PO:0020099) and the pollen sperm cell (PO:0025121).
 * brachycyte (PO:0030058): A native plant cell (PO:0025606) that develops from a cell in a protonema (PO:0030003) and has a thick cell wall.
 * bulliform cell (PO:0004001): An enlarged more or less thin-walled leaf pavement cell, present, with other similar cells, in longitudinal rows in leaves of monocots.
 * bundle sheath cell (PO:0025541): A ground tissue cell (PO:0000076) that is part of a bundle sheath (PO:0006023).
 * bundle sheath chlorenchyma cell (PO:0025542): A chlorenchyma cell (PO:0000076) that is part of a bundle sheath (PO:0006023).
+## C
 * callus parenchyma cell (PO:0025285): A parenchyma cell that is part of a plant callus.
 * cambial initial cell (PO:0000295): An initial cell (PO:0004011) that is part of the vascular cambium (PO:0005598) or cork cambium (PO:0005599), and by periclinal divisions, produces cells to the outside or inside of the cambial axis.
 * caulonema cell (PO:0030002): A chlorenchyma cell that is part of a caulonema and has cross walls of adjacent cells that are oblique to the protonema axis.
@@ -32,6 +35,7 @@
 * companion cell (PO:0000071): A parenchyma cell (PO:0000074) that is adjacent to a sieve tube element (PO:0000289) and arises from the same phloem mother cell (PO:0000400) as the sieve tube element.
 * cortex-endodermis initial cell (PO:0025625): An initial cell (PO:0004011) that produces cortex (PO:0005708) and endodermis (PO:0000252).
 * cultured plant cell (PO:0000005): A plant cell (PO:0009002) that is grown or maintained in vitro.
+## E
 * early wood tracheary element (PO:0025461): A secondary xylem tracheary element (PO:0025445) that is part of a portion of early wood (PO:0004515).
 * embryo apical cell (PO:0025284): A sporophyte meristematic apical cell that is part of a plant embryo and is the uppermost cell formed after the first division of a zygote.
 * embryo basal cell (PO:0002002): A native plant cell (PO:0025606) that is the lower-most cell formed after the first division of the plant zygote (PO:0000423) and is part of a plant embryo (PO:0009009).
@@ -47,6 +51,7 @@
 * epithem cell (PO:0000066): A parenchyma cell of the mesophyll of a hydathode found between the xylem endings and the epidermis.
 * exodermal passage cell (PO:0006207): A short cell in the dimorphic type of exodermis with cell wall that remains non-thickened.
 * female archesporial cell (PO:0006015): An archesporial cell (PO:0030056) that is part of a megasporangium (PO:0025201) and divides to give rise to a megasporocyte (PO:0000431).
+## F, G, H, I
 * fusiform initial cell (PO:0000079): An elongated cambial initial cell (PO:0000295) with approximately wedge-shaped ends that is part of the vascular cambium (PO:0005598) and gives rise to axial cells.
 * fiber tracheid (PO:0000355): A xylem fiber cell (PO:0000274) with bordered pits with pit cavities.
 * gametophore axillary hair basal cell (PO:0030064): An axillary hair basal cell that is part of a gametophore axillary hair base.
@@ -64,6 +69,7 @@
 * idioblast (PO:0000283): A native plant cell (PO:0025606) that markedly differs in form, size, or contents from other cells in the same tissue.
 * initial cell (PO:0004011): A meristematic cell (PO:0004010) that by division gives rise to two cells, one of which remains meristematic, while the other is added to the plant body.
 * intermediary companion cell (PO:0025460): A companion cell (PO:0000400) that has dense cytoplasm, a small vacuole, proplastids rather than chloroplasts, and abundant and highly branched plasmodesmata linking it to adjacent mesophyll cells.
+## L
 * lateral root cap epidermal initial cell (PO:0000061): A root initial cell (PO:0000059) that produces lateral root cap cells and root epidermis (PO:0006036).
 * laticifer cell (PO:0025031): A ground tissue cell (PO:0025030) that contains latex.
 * late wood tracheary element (PO:0025462): A secondary xylem tracheary element (PO:0025445) that is part of a portion of late wood (PO:0004516).
@@ -78,6 +84,7 @@
 * leptoid (PO:0025033A):  native plant cell (PO:0025606) that resembles in structure the sieve elements (PO:0025406) of vascular plants.
 * libriform fiber cell (PO:0004520): A xylem fiber cell (PO:0000274) with simple pits.
 * long cell (PO:0004717): A more or less rectangular leaf pavement cell in which the proximodistal dimension is several times longer than the transverse dimension.
+## M
 * male archesporial cell (PO:0006014): An archesporial cell (PO:0030056) that is part of a microsporangium (PO:0025202) and divides to gives rise to a microsporocyte (PO:0020047).
 * megasporangium tapetum cell (PO:0025564): A tapetum cell (PO:0025543) that is part of a megasporangium tapetum (PO:0025315).
 * megasporocyte (PO:0000431): A sporocyte (PO:0006204) that produces four haploid (1n) megaspores (PO:0020019).
@@ -90,6 +97,7 @@
 * microsporocyte (PO:0020047): A sporocyte (PO:0006204) that produces four haploid (1n) microspores (PO:0020048).
 * multicellular trichome branch cell (PO:0025163): A trichome cell (PO:0008030) that forms a branch of a multicellular trichome (PO:0025162).
 * myrosin cell (PO:0000352): A cell containing glucosinolates (\mustard oil glucosides\) and myrosinases, enzymes hydrolyzing the glucosinolates.
+## N
 * non-articulated laticifer cell (PO:0006222): A laticifer cell (PO:0025031) that is not joined longitudinally to other laticifer cells to form a tube.
 * non-hair root epidermal cell (PO:0000263): A root epidermal cell (PO:0025164) that develops from an epidermal initial (PO:0000349) and does not have as part a root hair (GO:0035618).
 * non-vascular leaf initial cell (PO:0030087): An initial cell (PO:0004011) that is part of a gametophore (PO:0030018) and gives rise to a non-vascular leaf (PO:0025075).
