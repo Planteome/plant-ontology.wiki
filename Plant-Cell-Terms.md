@@ -51,9 +51,10 @@
 * epithem cell (PO:0000066): A parenchyma cell of the mesophyll of a hydathode found between the xylem endings and the epidermis.
 * exodermal passage cell (PO:0006207): A short cell in the dimorphic type of exodermis with cell wall that remains non-thickened.
 * female archesporial cell (PO:0006015): An archesporial cell (PO:0030056) that is part of a megasporangium (PO:0025201) and divides to give rise to a megasporocyte (PO:0000431).
-## F, G, H, I
+## F
 * fusiform initial cell (PO:0000079): An elongated cambial initial cell (PO:0000295) with approximately wedge-shaped ends that is part of the vascular cambium (PO:0005598) and gives rise to axial cells.
 * fiber tracheid (PO:0000355): A xylem fiber cell (PO:0000274) with bordered pits with pit cavities.
+## G
 * gametophore axillary hair basal cell (PO:0030064): An axillary hair basal cell that is part of a gametophore axillary hair base.
 * gametophore axillary hair terminal cell (PO:0030062): An axillary hair terminal cell that is the long terminal cell of a gametophore axillary hair.
 * gametophore axis meristematic apical cell (PO:0030023): A shoot axis meristematic apical cell at the tip of a gametophore axis.
@@ -65,6 +66,7 @@
 * ground tissue cell (PO:0025030): A native plant cell (PO:0025606) that is part of a portion of ground tissue (PO:0025059).
 * guard cell (PO:0000293): A shoot epidermal cell (PO:0025165) that is one of a pair of cells flanking the stomatal pore (PO:0008032).
 * guard mother cell (PO:0000351): A shoot epidermal cell (PO:0025165) that divides to produce the guard cells (PO:0000293).
+## H, I
 * hydroid (PO:0025032): A native plant cell (PO:0025606) that is dead at maturity, lacks specialized wall thickenings or lignin, and has tapered ends that are thin and partially hydrolyzed.
 * idioblast (PO:0000283): A native plant cell (PO:0025606) that markedly differs in form, size, or contents from other cells in the same tissue.
 * initial cell (PO:0004011): A meristematic cell (PO:0004010) that by division gives rise to two cells, one of which remains meristematic, while the other is added to the plant body.
@@ -103,7 +105,9 @@
 * non-vascular leaf initial cell (PO:0030087): An initial cell (PO:0004011) that is part of a gametophore (PO:0030018) and gives rise to a non-vascular leaf (PO:0025075).
 * non-vascular leaf meristematic apical cell (PO:0030013): A leaf meristematic apical cell (PO:0030011) that is part of a leaf apex of a non-vascular leaf.
 * native plant cell (PO:0025606): A plant cell (PO:0009002) that is either part of a multicellular whole plant (PO:0000003) 'in vivo' or a unicellular organism 'in natura' (i.e. part of a natural environment).
+## O
 * ordinary companion cell (PO:0025459): A companion cell (PO:0000400) that lacks cell wall invaginations and has few or no plasmodesmata connecting it to adjacent mesophyll cells.
+## P
 * palisade mesophyll cell (PO:0006206): Elongated chlorenchymatous cell oriented perpendicular to the leaf surface and which is active in photosynthesis.
 * papilla cell (PO:0025166): An epidermal pavement cell with a short protuberance.
 * parenchyma cell (PO:0000074): A relatively unspecialized ground tissue cell with a nucleate protoplast.
@@ -141,6 +145,7 @@
 * protonemal side branch rhizoid initial cell (PO:0030077): A protonema side branch initial that gives rise to a protonemal rhizoid.
 * protonema sub-apical initial cell (PO:0030086): An initial cell that is produced by longitudinal division of a sub-apical cell of a protonema.
 * protoxylem tracheary element (PO:0025575): A primary xylem tracheary element (PO:0025444) with predominately annular or helical secondary wall thickening that are the first formed tracheary elements (PO:0000290) at a particular location.
+## R
 * ray initial cell (PO:0000082): A cambial initial cell (PO:0000295) that gives rise to ray cells of the secondary xylem (PO:0005848) and secondary phloem (PO:0005043).
 * ray secondary xylem parenchyma cell (PO:0004527): A parenchyma cell (PO:0000074) that develops from a ray initial (PO:0000082) and is part of a portion of ray secondary xylem parenchyma (PO:0004534).
 * resin cell (PO:0025604A plant epidermal cell (PO:0004013) that secretes plant resin (PO:0025603), and may line resin canals (PO:0005665) and/or be associated with resin blisters (or cysts).
@@ -200,14 +205,14 @@
 * trichoblastPO:0000262A root epidermal cell (PO:0025164) that is the smaller cell produced by the asymmetric division of an epidermal intial cell (PO:0000349) and gives rise to a root hair (GO:0035618).
 * trichome cellPO:0008030A plant cell (PO:0009002) that is part of a multicellular trichome (PO:0000282).
 * unicellular plant gametangiumPO:0025521A native plant cell (PO:0025606) that produces one or more gametes (PO:0025006) and participates in the gametophyte development stage (PO:0028003).
+## U, V
 * unicellular trichomePO:0025537A trichome (PO:0000282) that is a single plant cell (PO:0009002).
 * upright ray secondary xylem parenchyma cellPO:0004528A ray secondary xylem parenchyma cell (PO:0004527) that is oriented with its longest dimension parallel to the plant axis (PO:0025004) in which it is found.
-* 
 * vascular leaf founder cellPO:0025592A phyllome founder cell (PO:0025586) that is part of a vascular leaf anlagen (PO:0025431).
 * vascular leaf meristematic apical cellPO:0030012A leaf meristematic apical cell that is part of the leaf apex of a vascular leaf.
 * vascular shoot axis meristematic apical cellPO:0030024A shoot axis meristematic apical cell at the tip of a shoot apex in a shoot system that has as part vascular tissue.
 * ventral canal cellPO:0025524A native plant cell (PO:0025606) that develops from the archegonium central cell (PO:0025509), and lies at the base of the archegonium neck (PO:0030039), above the archegonium egg cell (PO:0025122) in the venter (PO:0030038).
+## X
 * xylem fiber cellPO:0000274A fiber cell (PO:0025407) that is part of a portion of xylem (PO:0005352) tissue.
 * xylem pole pericycle cellPO:0000064A pericycle cell that is adjacent to the protoxylem of a vascular bundle.
-* 
 
