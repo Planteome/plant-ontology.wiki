@@ -4,55 +4,55 @@
 * antipodal cellPO:0020093Cell, commonly three in number as in the eight-nucleate embryo sac, located at the other end of the embryo sac from the egg cell.
 * anther wall tapetum cell (PO:0025545): A microsporangium tapetum cell (PO:0025544) that is part of the anther wall tapetum (PO:0009071).
 * antheridium jacket layer cell (PO:0030052): A native plant cell (PO:0025606) that is part of an antheridium jacket layer (PO:0030053).
-* antheridium sperm cellPO:0025120A plant sperm cell (PO:0000084) which develops from a spermatogenous cell (PO:0025525) and is located in an antheridium (PO:0025125).
-* archegonium central cellPO:0025509): A native plant cell (PO:0025606) that is the larger, distal cell arising from the first division of an archegonium initial cell (PO:0025510).
-* archegonium egg cellPO:0025122): A plant egg cell (PO:0020094) that develops from the archegonium central cell (PO:0025509) and is located in the venter (PO:0030038).
-* archegonium initial cellPO:0025510): An initial cell (PO:0004011) that divides asymmetrically to form an archegonium central cell (PO:0025509) and a smaller archegonium neck canal cell (PO:0030035).
-* archegonium neck canal cellPO:0030065): A native plant cell (PO:0025606) that is one of the axial row of cells in an immature archegonium neck (PO:0030039).
-* archesporial cellPO:0030056): A native plant cell (PO:0025606) that divides to gives rise to a sporocyte (PO:0006204) and is part of a sporangium (PO:0025094).
-* articulated laticifer cellPO:0006221): A laticifer cell (PO:0025031) that is joined longitudinally to other articulated laticifer cells to form a tube.
-* axial secondary xylem parenchyma cellPO:0004526): A secondary xylem parenchyma cell (PO:0004525) that is part of a portion of axial secondary xylem parenchyma (PO:0004533).
-* axillary hair basal cellPO:0025319): A trichome cell (PO:0008030) that is part of a base of an axillary hair (PO:0025316).
-* axillary hair terminal cellPO:0025317): A trichome cell (PO:0008030) that is the long terminal cell of an axillary hair (PO:0008030).
-* basal endosperm transfer cellPO:0009018): A transfer cell that is part of a basal endosperm transfer layer.
+* antheridium sperm cell (PO:0025120A plant sperm cell (PO:0000084) which develops from a spermatogenous cell (PO:0025525) and is located in an antheridium (PO:0025125).
+* archegonium central cell (PO:0025509): A native plant cell (PO:0025606) that is the larger, distal cell arising from the first division of an archegonium initial cell (PO:0025510).
+* archegonium egg cell (PO:0025122): A plant egg cell (PO:0020094) that develops from the archegonium central cell (PO:0025509) and is located in the venter (PO:0030038).
+* archegonium initial cell (PO:0025510): An initial cell (PO:0004011) that divides asymmetrically to form an archegonium central cell (PO:0025509) and a smaller archegonium neck canal cell (PO:0030035).
+* archegonium neck canal cell (PO:0030065): A native plant cell (PO:0025606) that is one of the axial row of cells in an immature archegonium neck (PO:0030039).
+* archesporial cell (PO:0030056): A native plant cell (PO:0025606) that divides to gives rise to a sporocyte (PO:0006204) and is part of a sporangium (PO:0025094).
+* articulated laticifer cell (PO:0006221): A laticifer cell (PO:0025031) that is joined longitudinally to other articulated laticifer cells to form a tube.
+* axial secondary xylem parenchyma cell (PO:0004526): A secondary xylem parenchyma cell (PO:0004525) that is part of a portion of axial secondary xylem parenchyma (PO:0004533).
+* axillary hair basal cell (PO:0025319): A trichome cell (PO:0008030) that is part of a base of an axillary hair (PO:0025316).
+* axillary hair terminal cell (PO:0025317): A trichome cell (PO:0008030) that is the long terminal cell of an axillary hair (PO:0008030).
+* basal endosperm transfer cell (PO:0009018): A transfer cell that is part of a basal endosperm transfer layer.
 * body cellPO:0025526A spermatogenous cell (PO:0025525) of the microgametophyte (PO:0025280) that divides to produce a vegetative cell (PO:0020099) and the pollen sperm cell (PO:0025121).
-* brachycytePO:0030058): A native plant cell (PO:0025606) that develops from a cell in a protonema (PO:0030003) and has a thick cell wall.
-* bulliform cellPO:0004001): An enlarged more or less thin-walled leaf pavement cell, present, with other similar cells, in longitudinal rows in leaves of monocots.
-* bundle sheath cellPO:0025541): A ground tissue cell (PO:0000076) that is part of a bundle sheath (PO:0006023).
-* bundle sheath chlorenchyma cellPO:0025542): A chlorenchyma cell (PO:0000076) that is part of a bundle sheath (PO:0006023).
-* callus parenchyma cellPO:0025285A parenchyma cell that is part of a plant callus.
-* cambial initial cellPO:0000295An initial cell (PO:0004011) that is part of the vascular cambium (PO:0005598) or cork cambium (PO:0005599), and by periclinal divisions, produces cells to the outside or inside of the cambial axis.
-* caulonema cellPO:0030002A chlorenchyma cell that is part of a caulonema and has cross walls of adjacent cells that are oblique to the protonema axis.
-* caulonema meristematic apical cellPO:0030081A protonema meristematic apical cell that is part of a caulonema.
-* chlorenchyma cellPO:0000076A parenchyma cell containing chloroplasts; a component of leaf mesophyll and other green parenchyma tissue.
-* chloronema cellPO:0030001A chlorenchyma cell that is part of a chloronema and has cross walls of adjacent cells that are perpendicular to the protonema axis.
-* chloronema meristematic apical cellPO:0030082A protonema meristematic apical cell that is part of a chloronema.
-* collenchyma cellPO:0000075An elongated plant cell with unevenly thickened non-lignified primary walls that is alive at maturity.
+* brachycyte (PO:0030058): A native plant cell (PO:0025606) that develops from a cell in a protonema (PO:0030003) and has a thick cell wall.
+* bulliform cell (PO:0004001): An enlarged more or less thin-walled leaf pavement cell, present, with other similar cells, in longitudinal rows in leaves of monocots.
+* bundle sheath cell (PO:0025541): A ground tissue cell (PO:0000076) that is part of a bundle sheath (PO:0006023).
+* bundle sheath chlorenchyma cell (PO:0025542): A chlorenchyma cell (PO:0000076) that is part of a bundle sheath (PO:0006023).
+* callus parenchyma cell (PO:0025285A parenchyma cell that is part of a plant callus.
+* cambial initial cell (PO:0000295An initial cell (PO:0004011) that is part of the vascular cambium (PO:0005598) or cork cambium (PO:0005599), and by periclinal divisions, produces cells to the outside or inside of the cambial axis.
+* caulonema cell (PO:0030002A chlorenchyma cell that is part of a caulonema and has cross walls of adjacent cells that are oblique to the protonema axis.
+* caulonema meristematic apical cell (PO:0030081A protonema meristematic apical cell that is part of a caulonema.
+* chlorenchyma cell (PO:0000076A parenchyma cell containing chloroplasts; a component of leaf mesophyll and other green parenchyma tissue.
+* chloronema cell (PO:0030001A chlorenchyma cell that is part of a chloronema and has cross walls of adjacent cells that are perpendicular to the protonema axis.
+* chloronema meristematic apical cell (PO:0030082A protonema meristematic apical cell that is part of a chloronema.
+* collenchyma cell (PO:0000075An elongated plant cell with unevenly thickened non-lignified primary walls that is alive at maturity.
 * columella root cap initial cellPO:0020133A root initial cell (PO:0000059) that produces columella cells in the root cap (PO:0020123). In direct contact with quiescent center (PO:0020149).
-* companion cellPO:0000071A parenchyma cell (PO:0000074) that is adjacent to a sieve tube element (PO:0000289) and arises from the same phloem mother cell (PO:0000400) as the sieve tube element.
+* companion cell (PO:0000071A parenchyma cell (PO:0000074) that is adjacent to a sieve tube element (PO:0000289) and arises from the same phloem mother cell (PO:0000400) as the sieve tube element.
 * cortex-endodermis initial cellPO:0025625An initial cell (PO:0004011) that produces cortex (PO:0005708) and endodermis (PO:0000252).
-* cultured plant cellPO:0000005A plant cell (PO:0009002) that is grown or maintained in vitro.
-* early wood tracheary elementPO:0025461A secondary xylem tracheary element (PO:0025445) that is part of a portion of early wood (PO:0004515).
-* embryo apical cellPO:0025284A sporophyte meristematic apical cell that is part of a plant embryo and is the uppermost cell formed after the first division of a zygote.
-* embryo basal cellPO:0002002A native plant cell (PO:0025606) that is the lower-most cell formed after the first division of the plant zygote (PO:0000423) and is part of a plant embryo (PO:0009009).
-* embryo hypophysisPO:0020109A native plant cell (PO:0025606) that is the uppermost cell of a suspensor (PO:0020108) and from which part of the root (PO:0009005) and root cap (PO:0020123) in a plant embryo (PO:0009009) of angiosperms are derived.
-* embryo plant cellPO:0025028A native plant cell (PO:0025606) that is part of a plant embryo (PO:0009009).
+* cultured plant cell (PO:0000005A plant cell (PO:0009002) that is grown or maintained in vitro.
+* early wood tracheary element (PO:0025461A secondary xylem tracheary element (PO:0025445) that is part of a portion of early wood (PO:0004515).
+* embryo apical cell (PO:0025284A sporophyte meristematic apical cell that is part of a plant embryo and is the uppermost cell formed after the first division of a zygote.
+* embryo basal cell (PO:0002002A native plant cell (PO:0025606) that is the lower-most cell formed after the first division of the plant zygote (PO:0000423) and is part of a plant embryo (PO:0009009).
+* embryo hypophysis (PO:0020109A native plant cell (PO:0025606) that is the uppermost cell of a suspensor (PO:0020108) and from which part of the root (PO:0009005) and root cap (PO:0020123) in a plant embryo (PO:0009009) of angiosperms are derived.
+* embryo plant cell (PO:0025028A native plant cell (PO:0025606) that is part of a plant embryo (PO:0009009).
 * embryo sac cellPO:0025026A native plant cell (PO:0025606) that is part of an embryo sac (PO:0025074).
-* embryo sac central cellPO:0020090An embryo sac cell (PO:0025026) that is largest cell in a mature embryo sac (PO:0025074).
-* embryo sac egg cellPO:0025123A plant egg cell (PO:0020094) that is part of an egg apparatus (PO:0020096).
-* endodermis cellPO:0025624A ground tissue cell (PO:0025030) that is part of a portion of endodermis (PO:0000252).
-* endodermal passage cellPO:0006208Cell in the endodermal layer of the root with cell wall that remains non-thickened.
-* epidermal cork cellPO:0000041One of the two types of short cells in the epidermis of grasses and bamboos. It is usually paired with silica cell.
-* epidermal rhizoid initial cellPO:0030068A plant epidermal initial cell (PO:0000349) that gives rise to an epidermal rhizoid (PO:0030071).
-* epithem cellPO:0000066A parenchyma cell of the mesophyll of a hydathode found between the xylem endings and the epidermis.
-* exodermal passage cellPO:0006207A short cell in the dimorphic type of exodermis with cell wall that remains non-thickened.
+* embryo sac central cell (PO:0020090An embryo sac cell (PO:0025026) that is largest cell in a mature embryo sac (PO:0025074).
+* embryo sac egg cell (PO:0025123A plant egg cell (PO:0020094) that is part of an egg apparatus (PO:0020096).
+* endodermis cell (PO:0025624A ground tissue cell (PO:0025030) that is part of a portion of endodermis (PO:0000252).
+* endodermal passage cell (PO:0006208Cell in the endodermal layer of the root with cell wall that remains non-thickened.
+* epidermal cork cell (PO:0000041One of the two types of short cells in the epidermis of grasses and bamboos. It is usually paired with silica cell.
+* epidermal rhizoid initial cell (PO:0030068A plant epidermal initial cell (PO:0000349) that gives rise to an epidermal rhizoid (PO:0030071).
+* epithem cell (PO:0000066A parenchyma cell of the mesophyll of a hydathode found between the xylem endings and the epidermis.
+* exodermal passage cell (PO:0006207A short cell in the dimorphic type of exodermis with cell wall that remains non-thickened.
 * female archesporial cellPO:0006015An archesporial cell (PO:0030056) that is part of a megasporangium (PO:0025201) and divides to give rise to a megasporocyte (PO:0000431).
-* fusiform initial cellPO:0000079An elongated cambial initial cell (PO:0000295) with approximately wedge-shaped ends that is part of the vascular cambium (PO:0005598) and gives rise to axial cells.
-* fiber tracheidPO:0000355A xylem fiber cell (PO:0000274) with bordered pits with pit cavities.
-* gametophore axillary hair basal cellPO:0030064An axillary hair basal cell that is part of a gametophore axillary hair base.
-* gametophore axillary hair terminal cellPO:0030062An axillary hair terminal cell that is the long terminal cell of a gametophore axillary hair.
-* gametophore axis meristematic apical cellPO:0030023A shoot axis meristematic apical cell at the tip of a gametophore axis.
-* gametophore bud initial cellPO:0030083A protonema sub-apical initial hat gives rise to a gametophore bud.
+* fusiform initial cell (PO:0000079An elongated cambial initial cell (PO:0000295) with approximately wedge-shaped ends that is part of the vascular cambium (PO:0005598) and gives rise to axial cells.
+* fiber tracheid (PO:0000355A xylem fiber cell (PO:0000274) with bordered pits with pit cavities.
+* gametophore axillary hair basal cell (PO:0030064An axillary hair basal cell that is part of a gametophore axillary hair base.
+* gametophore axillary hair terminal cell (PO:0030062An axillary hair terminal cell that is the long terminal cell of a gametophore axillary hair.
+* gametophore axis meristematic apical cell (PO:0030023A shoot axis meristematic apical cell at the tip of a gametophore axis.
+* gametophore bud initial cell (PO:0030083A protonema sub-apical initial hat gives rise to a gametophore bud.
 * gametophore meristematic apical cellPO:0030019A shoot meristematic apical cell that is part of a gametophore.
 * gametophyte meristematic apical cellPO:0030014An apical cell that is part of a whole plant in the gametophytic phase.
 * gelatinous fiber cellPO:0025422A xylem fiber cell (PO:0000274) in which the inner-most layer of the secondary cell wall (GO:0009531) contains abundant cellulose and is poor in lignin.
