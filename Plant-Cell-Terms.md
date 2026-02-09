@@ -215,12 +215,3 @@
 ## X
 * xylem fiber cell (PO:0000274): A fiber cell (PO:0025407) that is part of a portion of xylem (PO:0005352) tissue.
 * xylem pole pericycle cell (PO:0000064): A pericycle cell that is adjacent to the protoxylem of a vascular bundle.
-: A native plant cell (PO:0025606) that gives rise to one or more plant sperm cells (PO:0000084).
-* spongy mesophyll cell (PO:0006205): Irregularly-shaped, chlorenchymatous cell, separated by large air spaces.
-* sporocyte (PO:0006204): A native plant cell (PO:0025606) which is diploid (2n), and undergoes meiosis (GO:0007126) to produce four haploid (1n) plant spores (PO:0025017).
-* sporophyte meristematic apical cell (PO:0030015): A meristematic apical cell that is part of a whole plant in the sporophytic phase.
-* stereid (PO:0030045): A ground tissue cell with thickened cell walls.
-* stigma papilla cell (PO:0025168): A papilla cell that is part of a stigma epidermis.
-* stomatal initial cell (PO:0000062): An plant epidermal initial cell (PO:0000349) that undergoes several rounds of uneven division, each time giving rise to a larger daughter cell that differentiates into an epidermal ground cell and a smaller daughter cell that remains meristematic, until the meristematic cell (PO:0004010) differentiates into a guard mother cell (PO:0000351).
-* subsidiary cell (PO:0000284): A shoot epidermal cell (PO:0025165) associated with a stomatal pore (PO:0008032) and at least morphologically distinguishable from the other epidermal cells.
-* synergid (PO:0000191): Cell, usually two in number, in the micropylar end of the embryo sac of angiosperms associated with the egg in the egg apparatus.
