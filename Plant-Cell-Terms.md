@@ -2,7 +2,7 @@
 ## A
 * alar cell [(PO:0030057)](https://browser.planteome.org/amigo/term/PO:0030057): A native plant cell (PO:0025606) located at the base of a non-vascular leaf (PO:0025075) adjacent to where the leaf attaches to the stem (PO:0009047). 
 * albuminous cell [(PO:0025412)](https://browser.planteome.org/amigo/term/PO:0025412): A parenchyma cell (PO:0000074) that is morphologically and physiologically associated with a sieve cell (PO:0025415) but does is not derived from the same initial cell (PO:0004011) as the sieve cell.
-* antipodal cell (PO:0020093): Cell, commonly three in number as in the eight-nucleate embryo sac, located at the other end of the embryo sac from the egg cell.
+* antipodal cell [(PO:0020093)](https://browser.planteome.org/amigo/term/PO:0020093): One of three embryo sac cells (PO:0025026), located at the chalazal (opposite) end of the embryo sac (PO:0025074) from the egg cell (PO:0025123).
 * anther wall tapetum cell (PO:0025545): A microsporangium tapetum cell (PO:0025544) that is part of the anther wall tapetum (PO:0009071).
 * antheridium jacket layer cell (PO:0030052): A native plant cell (PO:0025606) that is part of an antheridium jacket layer (PO:0030053).
 * antheridium sperm cell (PO:0025120): A plant sperm cell (PO:0000084) which develops from a spermatogenous cell (PO:0025525) and is located in an antheridium (PO:0025125).
