@@ -4,18 +4,29 @@
 
 * In order to ensure database integrity, identifiers are never removed. Terms that are retired or removed from the ontology are moved into the obsolete category. 
 * To ensure that the same identifier is not used twice, curators will be assigned non-overlapping ID ranges and listed on this page for documentation purposes. 
-* In the past, ranges were assigned to participating groups (see: https://wiki.plantontology.org/index.php/Accession_IDS_Guide)
+* In the past, ranges were assigned to participating groups (see: https://wiki.plantontology.org/index.php/Accession_IDS_Guide), but these have not ben used for some time.
 
-## Identifier range in use (from-to)
-* TAIR- PO:0000001- PO:0005000
-* Gramene/OSU (Jaiswal lab)- PO:0005001-PO:0010000
+## Identifier range in use (from-to, and some gaps exist in the ranges)
+* PO:0000001 - PO:0000431
+* PO:0001000 - PO:0001380
+* PO:0002000 - PO:0002004
+* PO:0003000 - PO:0003024
+* PO:0004000 - PO:0004013, PO:0004500 - PO:0004548
+* PO:0004700 - PO:0004726 
+* PO:0005001 - PO:0005060, PO:0005349 - PO:0005360
+* PO:0005415 - PO:0005427, PO:0005597 - PO:0005599
+* PO:0005621 - PO:0005679
+* PO:0005702 - PO:0005849
+* PO:0006000 - PO:0006505
+* PO:0007001 - PO:0007633
+* PO:0008001 - PO:0008048
+* PO:0009000 - PO:0009111
+* PO:0019018 - PO:0019026
+* PO:0020001 - PO:0020149
+* PO:0021002 - PO:0021004
+* PO:0025001 - PO:0028005
+* PO:0030001 - PO:0030136
 
-
-* IRIS-IRRI- 0010001-0015000
-* MaizeGDB- 0015001-0020000
-* UMSL- 0020001-0025000
-* NYBG- 0030001-0035000
-* Cornell/MAG -0035001-0040000 
 * PO Properties/relations -0040001-0040100
 
 ## Recently added terms:
