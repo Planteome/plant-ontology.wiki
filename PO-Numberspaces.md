@@ -4,10 +4,11 @@ Every term in the anatomy or developmental stage ontology is identified by a uni
 
 In order to ensure database integrity, identifiers are never removed. Terms that are retired/ removed from the ontology are moved into the obsolete category. To ensure that the same identifier is not used twice, each participating group will be assigned non-overlapping ID ranges and listed on this page for documentation purposes. These ranges will automatically act as (internal) identifiers for the group that submitted the term.
 
-## Group- Identifier range (from-to)
-* Planteome (formerly PO Consortium)- 0025001-0030000 
-* TAIR- 0000001-0005000
-* Gramene/OSU (Jaiswal lab)- 0005001-0010000
+## Group- Identifier range in use (from-to)
+* TAIR- PO:0000001- PO:0005000
+* Gramene/OSU (Jaiswal lab)- PO:0005001-PO:0010000
+
+
 * IRIS-IRRI- 0010001-0015000
 * MaizeGDB- 0015001-0020000
 * UMSL- 0020001-0025000
