@@ -13,7 +13,7 @@ In order to ensure database integrity, identifiers are never removed. Terms that
 * UMSL- 0020001-0025000
 * NYBG- 0030001-0035000
 * Cornell/MAG -0035001-0040000 
-* PO Properties -0040001-0040100
+* PO Properties/relations -0040001-0040100
 
 ## Recently added terms:
 * endodermis cell (PO:0025624): A ground tissue cell (PO:0025030) that is part of a portion of endodermis (PO:0000252).
