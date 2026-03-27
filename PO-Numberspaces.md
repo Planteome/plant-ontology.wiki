@@ -1,10 +1,12 @@
 # Unique identifiers assigned to ontology developers
 
-Every term in the anatomy or developmental stage ontology is identified by a unique identifier. Under the conventions that we have already established, the syntax of a '''PO''' identifier is '''PO:nnnnnnn''', where '''nnnnnnn''' is a zero-padded unique integer of seven digits.
+Every term in the anatomy or developmental stage ontology is identified by a unique identifier. Under the established conventions, the syntax of a '''PO''' identifier is '''PO:nnnnnnn''', where '''nnnnnnn''' is a ****zero-padded unique integer of seven digits****.
 
-In order to ensure database integrity, identifiers are never removed. Terms that are retired/ removed from the ontology are moved into the obsolete category. To ensure that the same identifier is not used twice, each participating group will be assigned non-overlapping ID ranges and listed on this page for documentation purposes. These ranges will automatically act as (internal) identifiers for the group that submitted the term.
+* * In order to ensure database integrity, identifiers are never removed. Terms that are retired or removed from the ontology are moved into the obsolete category. 
+* * To ensure that the same identifier is not used twice, curators will be assigned non-overlapping ID ranges and listed on this page for documentation purposes. 
+** In the past, ranges were assigned to participating groups (see: https://github.com/Planteome/plant-ontology/wiki/PO-Numberspaces)
 
-## Group- Identifier range in use (from-to)
+## Identifier range in use (from-to)
 * TAIR- PO:0000001- PO:0005000
 * Gramene/OSU (Jaiswal lab)- PO:0005001-PO:0010000
 
