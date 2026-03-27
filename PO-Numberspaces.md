@@ -6,7 +6,7 @@
 * To ensure that the same identifier is not used twice, curators will be assigned non-overlapping ID ranges and listed on this page for documentation purposes. 
 * In the past, ranges were assigned to participating groups (see: https://wiki.plantontology.org/index.php/Accession_IDS_Guide), but these have not ben used for some time.
 
-### Identifier range in use (from-to, and some gaps exist in the ranges)
+### Identifier range in use (from-to, some gaps exist in the ranges)
 * PO:0000001 - PO:0000431
 * PO:0001000 - PO:0001380
 * PO:0002000 - PO:0002004
