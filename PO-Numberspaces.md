@@ -24,7 +24,9 @@
 * PO:0028001 - PO:0028001
 * PO:0030001 - PO:0030136
 
-* PO Properties/relations -0040001-0040100
+* PO Properties/relations -PO:0040001-PO:0040100
+
+## For full list see: [PO Numberspaces sheet](https://docs.google.com/spreadsheets/d/1mESVGSl8ctGeAYRbSjCylktILf2a-lkxcb4lUt2AisE/edit?usp=sharing)  
 
 ## Recently added terms:
 * endodermis cell (PO:0025624): A ground tissue cell (PO:0025030) that is part of a portion of endodermis (PO:0000252).
