@@ -1,4 +1,4 @@
-# Unique identifiers assigned to ontology developers
+# Unique identifiers for ontology developers
 
 * Every term in the anatomy or developmental stage ontology is identified by a unique identifier. Under the established conventions, the syntax of a '''PO''' identifier is '''PO:nnnnnnn''', where '''nnnnnnn''' is a ****zero-padded unique integer of seven digits****.
 
