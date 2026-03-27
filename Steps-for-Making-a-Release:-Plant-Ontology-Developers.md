@@ -12,13 +12,6 @@
 
 * Once Release branch is reviewed, approved and merged go to:  * https://github.com/Planteome/plant-ontology/releases and click on "Draft new release"
 
-
-
-* # Travis Continuous Integration System
-
-Check the build status here: [![Build Status] 
-(https://travis-ci.org/Planteome/to.svg?branch=master)](https://travis-ci.org/Planteome/plant-ontology)
-
 * Push the result to the Release branch on GitHub : po.obo and po.owl are updated (also other files)
 
 * Create a new release on GitHub (tab Release): [https://github.com/Planteome/plant-ontology/releases](https://github.com/Planteome/plant-ontology/releases)
