@@ -20,6 +20,7 @@ In order to ensure database integrity, identifiers are never removed. Terms that
 * cortex-endodermis initial cell (PO:0025625): An initial cell (PO:0004011) that produces cortex (PO:0005708) and endodermis (PO:0000252).
 * plant gall (PO:0025626): A portion of plant tissue (PO:0009007) that develops in response an organism for the benefit of that organism.
 * phloem parenchyma cell (PO:0025627): A parenchyma cell (PO:0000074) that is associated with a sieve tube element (PO:0000289) and stores photosynthate.
+* aggregate fruit (PO:0025628): A fruit (PO:0009001) that develops from the merger of several plant ovaries (PO:0009072) that were separated in a single flower (PO:0009046). (Source: Wikipedia)
 
 
 
