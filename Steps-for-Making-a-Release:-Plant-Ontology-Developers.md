@@ -12,6 +12,17 @@
 
 * Once Release branch is reviewed, approved and merged go to:  * https://github.com/Planteome/plant-ontology/releases and click on "Draft new release"
 
+
+
+* # Travis Continuous Integration System
+
+Check the build status here: [![Build Status] 
+(https://travis-ci.org/Planteome/to.svg?branch=master)](https://travis-ci.org/Planteome/plant-ontology)
+
+* Push the result to the Release branch on GitHub : po.obo and po.owl are updated (also other files)
+
+* Create a new release on GitHub (tab Release): [https://github.com/Planteome/plant-ontology/releases](https://github.com/Planteome/plant-ontology/releases)
+
 * The value of the "Tag version" field MUST be vYYYY-MM-DD
 
 * The initial lowercase "v" is REQUIRED. The YYYY-MM-DD *must* match what is in the version IRI of the derived po.owl (data-version in
@@ -22,12 +33,3 @@ po.obo).
 * Then click "publish release"
 
 * IMPORTANT: NO MORE THAN ONE RELEASE PER DAY (or tags will conflict)
-
-* # Travis Continuous Integration System
-
-Check the build status here: [![Build Status] 
-(https://travis-ci.org/Planteome/to.svg?branch=master)](https://travis-ci.org/Planteome/plant-ontology)
-
-* Push the result to the Release branch on GitHub : po.obo and po.owl are updated (also other files)
-
-* Create a new release on GitHub (tab Release): [https://github.com/Planteome/plant-ontology/releases](https://github.com/Planteome/plant-ontology/releases)
