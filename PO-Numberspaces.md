@@ -4,7 +4,7 @@
 
 * In order to ensure database integrity, identifiers are never removed. Terms that are retired or removed from the ontology are moved into the obsolete category. 
 * To ensure that the same identifier is not used twice, curators will be assigned non-overlapping ID ranges and listed on this page for documentation purposes. Request an ID range if you plan to edit the PO.
-* In the past, ranges were assigned to participating groups (see: https://wiki.plantontology.org/index.php/Accession_IDS_Guide), but these have not ben used for some time.
+* In the past, ranges were assigned to participating groups (see: https://wiki.plantontology.org/index.php/Accession_IDS_Guide), but these have not been used for some time.
 
 ### Identifier range in use (from-to, some gaps exist in the ranges)
 * PO:0000001 - PO:0000431
